@@ -1,0 +1,15 @@
+cuve,jour,pH,acidite_titrable_g_l_equivalent_lactique,NaCl_g_100ml,temperature_C,observation
+T01,0,5.8,0.6,8.0,21,depart_synthetique
+T01,3,5.2,1.0,7.4,21,suivi
+T01,7,4.7,2.2,6.8,22,suivi
+T01,14,4.3,4.5,6.5,22,suivi
+T01,21,4.1,6.2,6.4,23,suivi
+T01,28,4.0,7.0,6.4,22,suivi
+T01,42,4.0,7.2,6.4,21,pas_de_liberation_deduite
+T02,0,5.8,0.6,8.0,21,depart_synthetique
+T02,3,5.3,0.9,7.3,21,suivi
+T02,7,4.9,1.6,6.7,22,suivi
+T02,14,4.6,2.5,6.2,22,suivi
+T02,21,4.8,2.2,5.2,27,anomalie_a_investiguer
+T02,28,5.0,1.8,5.1,28,lot_bloque
+T02,42,,,,25,prelevement_non_realise

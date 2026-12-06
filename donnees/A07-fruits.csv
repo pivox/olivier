@@ -1,0 +1,11 @@
+jour,station,fruits_examines,sans_signe_retenu,oeuf_vivant_sans_larve,larve_vivante,ancienne_galerie_vide,pourriture_sans_mouche_identifiee
+0,A,100,96,2,1,1,0
+0,B,100,93,2,3,1,1
+0,C,100,94,1,2,2,1
+0,D,100,95,1,1,1,2
+0,E,100,91,2,3,2,2
+7,A,100,91,2,3,2,2
+7,B,100,89,3,4,2,2
+7,C,100,91,2,3,2,2
+7,D,100,90,2,4,2,2
+7,E,100,89,3,4,2,2

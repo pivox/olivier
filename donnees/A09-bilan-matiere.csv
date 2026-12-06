@@ -1,0 +1,7 @@
+flux,sens,masse_kg,huile_pct_matiere_fraiche,eau_pct_matiere_fraiche
+olives,entree,5000,22,50
+eau_procede,entree,300,0,100
+huile_clarifiee,sortie,960,100,0
+grignon_humide,sortie,3900,3.2,62
+phase_aqueuse,sortie,420,0.8,98
+rejets_nettoyage,sortie,20,3,40

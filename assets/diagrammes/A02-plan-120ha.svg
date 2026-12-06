@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+<title id="title">A02 — Plan pédagogique synthétique de 120 hectares</title><desc id="desc">Rectangle de 1200 par 1000 mètres, bande de services ouest de 100 mètres, deux tournières de 20 mètres. Trois unités de sols S1, S2 et S3 et un pilote de 18 hectares. Coordonnées locales sans localisation réelle.</desc>
+<rect width="1000" height="760" fill="#fafaf7"/>
+<g font-family="Arial, sans-serif" fill="#22352c">
+<text x="60" y="42" font-size="25" font-weight="bold">A02 · 120 ha · CAS SYNTHÉTIQUE / حالة خياليّة</text>
+<text x="60" y="70" font-size="16">Géométrie proportionnelle ; aucune parcelle réelle. Coordonnées en mètres.</text>
+<rect x="80" y="100" width="600" height="500" fill="#eee9d9" stroke="#22352c" stroke-width="2"/>
+<rect x="80" y="100" width="50" height="500" fill="#bac3c9"/>
+<rect x="130" y="110" width="175" height="480" fill="#d5e8bd"/>
+<rect x="305" y="110" width="175" height="480" fill="#f2d89e"/>
+<rect x="480" y="110" width="200" height="480" fill="#dfc2ad"/>
+<path d="M130 100V600 M305 110V590 M480 110V590 M130 110H680 M130 590H680" fill="none" stroke="#45584a" stroke-width="1.5"/>
+<rect x="130" y="140" width="100" height="450" fill="none" stroke="#3862a1" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="175" y="355" font-size="20" font-weight="bold">S1</text><text x="165" y="382" font-size="16">33,6 ha</text>
+<text x="365" y="355" font-size="20" font-weight="bold">S2</text><text x="350" y="382" font-size="16">33,6 ha</text>
+<text x="565" y="355" font-size="20" font-weight="bold">S3</text><text x="550" y="382" font-size="16">38,4 ha</text>
+<text x="720" y="145" font-size="18" font-weight="bold">1 · Services : 10 ha</text>
+<text x="720" y="175" font-size="16">x = 0 à 100</text>
+<text x="720" y="220" font-size="18" font-weight="bold">2 · Tournières : 4,4 ha</text>
+<text x="720" y="250" font-size="16">y = 0–20 et 980–1000</text>
+<text x="720" y="295" font-size="18" font-weight="bold">3 · Surface utile : 105,6 ha</text>
+<text x="720" y="325" font-size="16">x = 100–1200 ; y = 20–980</text>
+<text x="720" y="415" font-size="18" font-weight="bold" fill="#3862a1">4 · Pilote : 18 ha</text>
+<text x="720" y="445" font-size="16">x = 100–300 ; y = 20–920</text>
+<text x="720" y="475" font-size="16">25 rangs × 180 plants</text>
+<text x="720" y="505" font-size="16">8 m × 5 m ; 4 500 plants</text>
+<text x="87" y="360" font-size="20" font-weight="bold">1</text>
+<text x="610" y="106" font-size="9">2</text><text x="610" y="598" font-size="9">2</text>
+<text x="145" y="164" font-size="20" font-weight="bold" fill="#3862a1">4</text>
+<path d="M55 175V115 L49 128 M55 115L61 128" stroke="#22352c" stroke-width="2" fill="none"/>
+<text x="48" y="90" font-size="17">N</text>
+<text x="58" y="621" font-size="14">0</text><text x="118" y="621" font-size="14">100</text><text x="293" y="621" font-size="14">450</text><text x="468" y="621" font-size="14">800</text><text x="662" y="621" font-size="14">1200</text>
+<text x="40" y="604" font-size="14">0</text><text x="28" y="105" font-size="14">1000</text>
+<text x="80" y="660" font-size="16">P : 10 × 10 m → 110 rangs × 96 = 10 560 arbres</text>
+<text x="80" y="690" font-size="16">I : 8 × 5 m → 137 rangs × 192 = 26 304 arbres</text>
+<text x="80" y="724" font-size="14">Les rangs ne sont pas dessinés. Le pilote appartient à S1 et ne s'ajoute pas à sa surface.</text>
+</g></svg>

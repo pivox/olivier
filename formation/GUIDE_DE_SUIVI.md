@@ -72,3 +72,7 @@ Pose une question précise : « Dans le module 11, je comprends la dose nette, m
 ## 8. Sources / المصادر
 
 L’organisation pédagogique de cette page est propre au projet. Les contenus techniques sont documentés dans chaque cours et dans [SOURCES.md](../references/SOURCES.md). Pour approfondir les pratiques agronomiques : [COI — Production techniques in olive growing](https://www.internationaloliveoil.org/product/production-techniques-in-olive-growing/).
+
+## Parcours étendu / المسار الموسّع
+
+Ce guide concerne les fondations. La progression approfondie et les niveaux personnels sont décrits dans [Objectif expert FR](../programme/OBJECTIF_EXPERT_FR.md) et [الهدف بالتونسي](../programme/OBJECTIF_EXPERT_TN.md). Les dossiers A01–A12 et E01–E06 complètent les 30 modules ; consulter leur état de couverture avant de conclure à une maîtrise.

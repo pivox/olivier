@@ -1,0 +1,7 @@
+condition,mois,temperature_C,peroxydes_meq_O2_kg,K270,Md
+reference,0,20,7,0.13,0
+reference,3,20,10,0.15,0
+reference,6,20,14,0.18,0
+contrainte,0,30,7,0.13,0
+contrainte,3,30,16,0.22,0.5
+contrainte,6,30,24,0.29,1.8

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="t d">
+<title id="t">A04 — Racines et niveau de plantation, schémas originaux</title><desc id="d">Trois situations simplifiées : départ des racines au niveau final du sol, grosses racines tournantes dans la motte, et collet enterré. Aucun diamètre ni profondeur universelle n'est prescrit.</desc>
+<rect width="1080" height="560" fill="#fafaf7"/>
+<g font-family="Arial, sans-serif" fill="#243b31">
+<text x="30" y="40" font-size="24" font-weight="bold">A04 · Racines et niveau / الجذور ومستوى الغراسة</text>
+<text x="30" y="70" font-size="15">Schémas non anatomiques, sans échelle. Le repère réel est recherché avant plantation.</text>
+<path d="M360 100V455 M720 100V455" stroke="#d5d9d4"/>
+<g transform="translate(0 70)">
+<rect x="30" y="150" width="300" height="230" fill="#e6d5b9"/>
+<path d="M30 150H330" stroke="#78684d" stroke-width="3"/>
+<rect x="90" y="150" width="180" height="170" rx="8" fill="#baa179" stroke="#8c7958" stroke-dasharray="6 4"/>
+<path d="M180 45V150L145 180 M180 150L217 181 M180 150L177 260 M145 180L112 245 M217 181L248 245 M177 225L145 281 M177 225L216 280" stroke="#6d5032" stroke-width="9" fill="none" stroke-linecap="round"/>
+<circle cx="180" cy="150" r="10" fill="none" stroke="#248448" stroke-width="4"/>
+<text x="42" y="408" font-size="20" font-weight="bold">A · Niveau recherché</text>
+<text x="42" y="435" font-size="15">Départ des racines repéré</text>
+</g>
+<g transform="translate(360 70)">
+<rect x="85" y="150" width="190" height="190" rx="10" fill="#baa179" stroke="#8c7958" stroke-width="3"/>
+<path d="M180 45V160L130 195C86 240 110 315 180 317C250 319 270 255 245 215C225 187 198 180 172 195C135 215 145 277 188 280C225 282 232 245 212 230" fill="none" stroke="#8c4d29" stroke-width="10" stroke-linecap="round"/>
+<path d="M118 335L250 188 M118 188L250 335" stroke="#bd4840" stroke-width="4"/>
+<text x="42" y="408" font-size="20" font-weight="bold">B · Défaut à examiner</text>
+<text x="42" y="435" font-size="15">Grosses racines en boucle</text>
+</g>
+<g transform="translate(720 70)">
+<rect x="30" y="150" width="300" height="230" fill="#e6d5b9"/>
+<path d="M30 150H330" stroke="#78684d" stroke-width="3"/>
+<rect x="90" y="210" width="180" height="135" rx="8" fill="#baa179" stroke="#8c7958" stroke-dasharray="6 4"/>
+<path d="M180 45V210L140 242 M180 210L218 242 M180 210L176 310 M140 242L115 300 M218 242L245 300" stroke="#6d5032" stroke-width="9" fill="none" stroke-linecap="round"/>
+<circle cx="180" cy="210" r="10" fill="none" stroke="#bd4840" stroke-width="4"/>
+<path d="M282 150H296V210H282" stroke="#bd4840" stroke-width="3" fill="none"/>
+<text x="42" y="408" font-size="20" font-weight="bold">C · Niveau incorrect</text>
+<text x="42" y="435" font-size="15">Base de la tige enterrée</text>
+</g>
+<text x="30" y="540" font-size="14">A ne garantit pas à lui seul la qualité du plant ; B et C nécessitent une décision adaptée, pas une retouche cachée.</text>
+</g></svg>

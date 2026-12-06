@@ -1,0 +1,4 @@
+id,champ,ancienne,nouvelle,justification,piece_synthetique,statut
+r05,masse_recolte,3800,380,zero_ajoute_a_la_saisie,ticket_fictif_P03A_indique_380_kg,valide_pedagogique
+r10,eau_m3,,155,relecture_du_volume_cumule,fiche_fictive_C05B_indique_155_m3,valide_pedagogique
+r17,exclure,,doublon,copie_exacte_de_r14,controle_fictif_identifiants_r14_r17,valide_pedagogique

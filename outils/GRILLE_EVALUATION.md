@@ -45,3 +45,9 @@ Le total sur 40 permet de repérer une progression. Il ne suffit pas à valider 
 6. Quelle conclusion n’es-tu pas encore capable de soutenir ? / شنوّة الاستنتاج اللي مازلت ما تنجمش تثبتو؟
 
 **Références :** l’évaluation synthétise les compétences du [programme](../programme/PROGRAMME_FR.md) et des [cours sourcés](../formation/README.md).
+
+## Distinguer note et niveau / فرّق النقطة على المستوى
+
+Le score de cette grille évalue une réponse aux fondations. Il ne se convertit pas automatiquement en niveau personnel d’expertise. Utiliser le [portfolio](PORTFOLIO_EXPERT.md) et le [référentiel étendu](../programme/CARTE_SAVOIRS.md) pour les réalisations avancées et la pratique observée.
+
+النقطة هاذي تقيّم جواب، موش مستوى اختصاصك آلياً. التطبيق المتقدّم والميداني يتقيّم بملف الأدلة.

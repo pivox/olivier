@@ -1,0 +1,4 @@
+methode,effectif,heures_jour,debit_fruits_propres_kg_jour,collecte_fraction,fruits_blesses_pct_simule,cout_main_oeuvre_DT_jour,cout_materiel_DT_jour,transport_max_kg_jour,moulin_max_kg_jour
+manuel,10,8,4000,0.98,2,800,180,10000,9000
+peignes,8,8,8000,0.96,4,640,400,10000,9000
+vibreur,6,8,12000,0.93,8,480,900,10000,9000

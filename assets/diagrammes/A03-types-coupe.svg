@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="570" viewBox="0 0 1080 570" role="img" aria-labelledby="t d">
+<title id="t">A03 — Trois intentions de coupe, schémas originaux</title><desc id="d">A supprime une branche à son insertion sans enlever le collet ; B raccourcit sans relais développé ; C réduit vers une branche latérale existante. Les géométries sont schématiques et ne fixent aucun angle universel.</desc>
+<rect width="1080" height="570" fill="#fafaf7"/>
+<g font-family="Arial, sans-serif" fill="#243b31">
+<text x="35" y="40" font-size="24" font-weight="bold">A03 · Intentions de coupe / هدف القصّ</text>
+<text x="35" y="70" font-size="15">Schémas originaux, non anatomiques : reconnaître les tissus réels avant de couper.</text>
+<path d="M360 100V455 M720 100V455" stroke="#d5d9d4"/>
+<g transform="translate(10 75)">
+<path d="M95 355V100" stroke="#6c5134" stroke-width="25" stroke-linecap="round"/>
+<path d="M95 245L285 160" stroke="#b8b8b1" stroke-width="16" stroke-dasharray="12 7"/>
+<ellipse cx="114" cy="237" rx="19" ry="13" fill="#a18a62" transform="rotate(-25 114 237)"/>
+<path d="M130 208L146 246" stroke="#20834c" stroke-width="6"/>
+<path d="M155 271L124 244" stroke="#243b31" stroke-width="1.5"/>
+<text x="160" y="281" font-size="15">Collet conservé</text>
+<text x="28" y="392" font-size="21" font-weight="bold">A · Suppression</text>
+<text x="28" y="420" font-size="16">Toute la branche choisie</text>
+</g>
+<g transform="translate(370 75)">
+<path d="M115 355V220" stroke="#6c5134" stroke-width="20" stroke-linecap="round"/>
+<path d="M115 220V95" stroke="#b8b8b1" stroke-width="16" stroke-dasharray="12 7"/>
+<path d="M95 219L135 219" stroke="#be7026" stroke-width="6"/>
+<path d="M115 280L83 259 M115 250L146 231" stroke="#6c5134" stroke-width="6"/>
+<circle cx="83" cy="259" r="7" fill="#75a05d"/><circle cx="146" cy="231" r="7" fill="#75a05d"/>
+<text x="28" y="392" font-size="21" font-weight="bold">B · Raccourcissement</text>
+<text x="28" y="420" font-size="16">Sans relais développé</text>
+</g>
+<g transform="translate(730 75)">
+<path d="M95 355V240" stroke="#6c5134" stroke-width="25" stroke-linecap="round"/>
+<path d="M95 240V90" stroke="#b8b8b1" stroke-width="20" stroke-dasharray="12 7"/>
+<path d="M95 240L260 160" stroke="#6c5134" stroke-width="15" stroke-linecap="round"/>
+<path d="M76 219L110 225" stroke="#20834c" stroke-width="6"/>
+<path d="M182 235L184 197" stroke="#243b31" stroke-width="1.5"/>
+<text x="162" y="257" font-size="15">Relais conservé</text>
+<text x="28" y="392" font-size="21" font-weight="bold">C · Réduction</text>
+<text x="28" y="420" font-size="16">Vers un relais adapté</text>
+</g>
+<text x="35" y="539" font-size="15">Gris discontinu : partie retirée · Brun : bois conservé · Trait coloré : intention, pas gabarit d'angle.</text>
+</g></svg>

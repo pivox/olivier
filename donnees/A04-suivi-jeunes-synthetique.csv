@@ -1,0 +1,7 @@
+jour,cohorte_initiale_vivante,cohorte_initiale_morte_cumulee,remplacements_vivants,emplacements_occupes
+0,100,0,0,100
+7,99,1,0,99
+21,97,3,0,97
+42,96,4,0,96
+90,96,4,3,99
+180,95,5,3,98

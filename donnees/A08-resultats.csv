@@ -1,0 +1,4 @@
+date,indice_moyen,fruits_sur_arbre_kg_ha,fruits_collectes_kg_ha,rejet_kg_ha,fruits_moulin_kg_ha,huile_pct_MF,huile_contenue_kg_ha,huile_recuperee_kg_ha,huile_L_ha_densite_fictive_0_915,jours_chantier_4ha,marge_partielle_DT_ha
+D1,2.2,9000.0,8640.0,86.4,8553.6,16.8,1437.0048,1178.343936,1287.80758,5,15329.566976
+D2,3.35,8232.0,7902.72,158.0544,7744.6656,19.8,1533.443789,1318.761658,1441.269572,4,18046.573478
+D3,4.48,7020.0,6739.2,539.136,6200.064,22.25,1379.51424,1200.177389,1311.669277,4,16550.821581

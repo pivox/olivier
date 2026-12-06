@@ -1,0 +1,1830 @@
+{
+  "version": "2.0",
+  "date": "2026-12-06",
+  "objectif_fr": "Référence encyclopédique évolutive et parcours de forte expertise démontrée.",
+  "objectif_tn": "مرجع موسوعي يتطوّر ومسار اختصاص قوي بأدلة تطبيق.",
+  "avertissement_fr": "Le périmètre est une carte de travail, non une garantie de connaissance universelle ou une certification.",
+  "couverture_codes": {
+    "repere": "Orientation et approfondissement spécialisé encore nécessaire",
+    "introduction": "Notions enseignées sans pratique avancée complète",
+    "dossier": "Méthode et cas résolu dans un périmètre défini; validation réelle séparée"
+  },
+  "domaines": [
+    {
+      "id": "D01",
+      "titre_fr": "Botanique, anatomie et fonctionnement",
+      "titre_tn": "النبات والأعضاء وكيفاش تخدم الزيتونة",
+      "supports": [
+        {
+          "code": "01",
+          "fr": "formation/fr/01-biologie.md",
+          "tn": "formation/tn/01-biologie.md"
+        },
+        {
+          "code": "A01",
+          "fr": "approfondissements/fr/A01-biologie-reproduction-varietes.md",
+          "tn": "approfondissements/tn/A01-biologie-reproduction-varietes.md"
+        },
+        {
+          "code": "E02",
+          "fr": "encyclopedie/fr/E02-genetique-selection-recherche.md",
+          "tn": "encyclopedie/tn/E02-genetique-selection-recherche.md"
+        }
+      ],
+      "preuve_fr": "Expliquer un symptôme à partir des organes et distinguer mécanisme supposé et mesure.",
+      "preuve_tn": "فسّر عرض انطلاقاً من الأعضاء وفرّق الفرضية على القياس.",
+      "competences": [
+        {
+          "id": "D01.01",
+          "fr": "Situer espèce, sous-espèce, cultivar, clone et accession",
+          "tn": "تميّز النوع وتحت النوع والصنف والـclone والـaccession",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D01.02",
+          "fr": "Reconnaître racines, collet, tronc, charpentières et rameaux",
+          "tn": "تعرّف الجذور والرقبة والجذع والفروع والرميّات",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D01.03",
+          "fr": "Expliquer photosynthèse, respiration et allocation du carbone",
+          "tn": "تفسّر التركيب الضوئي والتنفس وتوزيع الكربون",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D01.04",
+          "fr": "Relier transport de l’eau, stomates et demande atmosphérique",
+          "tn": "تربط نقل الماء والثغور وطلب الجو",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D01.05",
+          "fr": "Distinguer source, puits, réserves et croissance",
+          "tn": "تفرّق المصدر والمصب والمخزون والنمو",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D01.06",
+          "fr": "Expliquer développement du fruit et accumulation d’huile",
+          "tn": "تفسّر نمو الثمرة وتراكم الزيت",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D01.07",
+          "fr": "Relier architecture racinaire, sol accessible et absorption",
+          "tn": "تربط شكل الجذور بالتربة المتاحة والامتصاص",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D01.08",
+          "fr": "Approfondir anatomie microscopique, hormones et signalisation",
+          "tn": "تعمّق تشريح الأنسجة والهرمونات والإشارات",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "titre_fr": "Phénologie, reproduction et alternance",
+      "titre_tn": "مراحل النمو والتكاثر والمعاومة",
+      "supports": [
+        {
+          "code": "02",
+          "fr": "formation/fr/02-cycle-annuel.md",
+          "tn": "formation/tn/02-cycle-annuel.md"
+        },
+        {
+          "code": "A01",
+          "fr": "approfondissements/fr/A01-biologie-reproduction-varietes.md",
+          "tn": "approfondissements/tn/A01-biologie-reproduction-varietes.md"
+        },
+        {
+          "code": "A08",
+          "fr": "approfondissements/fr/A08-maturite-recolte-rendements.md",
+          "tn": "approfondissements/tn/A08-maturite-recolte-rendements.md"
+        }
+      ],
+      "preuve_fr": "Établir un diagnostic de faible récolte en séparant floraison, nouaison et chute.",
+      "preuve_tn": "تشخّص ضعف الصابة وتفرّق الإزهار والعقد والسقوط.",
+      "competences": [
+        {
+          "id": "D02.01",
+          "fr": "Décrire et noter les stades avec unités d’observation constantes",
+          "tn": "توصف المراحل بنفس وحدات الملاحظة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D02.02",
+          "fr": "Expliquer induction, différenciation et développement floral",
+          "tn": "تفسّر التحريض والتمايز وتطور الزهرة",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D02.03",
+          "fr": "Distinguer pollinisation, fécondation et nouaison",
+          "tn": "تفرّق التلقيح والإخصاب والعقد",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D02.04",
+          "fr": "Construire un suivi de floraison et de nouaison",
+          "tn": "تبني متابعة الإزهار والعقد",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D02.05",
+          "fr": "Séparer faibles fleurs, faible nouaison et chute tardive",
+          "tn": "تفرّق قلة الزهور وضعف العقد والسقوط المتأخر",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D02.06",
+          "fr": "Relier charge, croissance et retour à fleurs",
+          "tn": "تربط الحمولة والنمو ورجوع الإزهار",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D02.07",
+          "fr": "Évaluer les limites d’une hypothèse de pollinisation",
+          "tn": "تقيّم حدود فرضية التلقيح",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D02.08",
+          "fr": "Interpréter plusieurs campagnes sans réduire l’alternance à une moyenne",
+          "tn": "تفسّر حملات متعددة والمعاومة من غير متوسط وحدو",
+          "couverture": "dossier"
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "titre_fr": "Diversité, variétés, génétique et sélection",
+      "titre_tn": "التنوّع والأصناف والوراثة والانتخاب",
+      "supports": [
+        {
+          "code": "03",
+          "fr": "formation/fr/03-varietes.md",
+          "tn": "formation/tn/03-varietes.md"
+        },
+        {
+          "code": "A01",
+          "fr": "approfondissements/fr/A01-biologie-reproduction-varietes.md",
+          "tn": "approfondissements/tn/A01-biologie-reproduction-varietes.md"
+        },
+        {
+          "code": "E02",
+          "fr": "encyclopedie/fr/E02-genetique-selection-recherche.md",
+          "tn": "encyclopedie/tn/E02-genetique-selection-recherche.md"
+        }
+      ],
+      "preuve_fr": "Comparer des matériels avec identité, essais, conditions et incertitudes documentés.",
+      "preuve_tn": "تقارن مواد نباتية بهوية وتجارب وظروف وحدود موثّقة.",
+      "competences": [
+        {
+          "id": "D03.01",
+          "fr": "Lire une fiche variétale et reconnaître synonymes et homonymes",
+          "tn": "تقرا بطاقة صنف وتكشف تشابه وتعدّد الأسماء",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D03.02",
+          "fr": "Évaluer la provenance et la traçabilité d’un matériel",
+          "tn": "تقيّم المصدر وتتبع المادة النباتية",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D03.03",
+          "fr": "Comparer usages huile/table, vigueur et aptitude au système",
+          "tn": "تقارن الزيت والمائدة والنمو والتوافق مع النظام",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D03.04",
+          "fr": "Distinguer identité moléculaire, santé et performance",
+          "tn": "تفرّق الهوية الجزيئية والصحة والأداء",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D03.05",
+          "fr": "Interpréter SSR, SNP, séquençage et limites d’un panel",
+          "tn": "تفسّر SSR وSNP والتسلسل وحدود الاختبار",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D03.06",
+          "fr": "Concevoir un essai de sélection avec interaction milieu-matériel",
+          "tn": "تصمّم تجربة انتخاب تراعي تفاعل الوسط والمادة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D03.07",
+          "fr": "Organiser une collection et sa duplication de sécurité",
+          "tn": "تنظّم collection ونسختها الاحتياطية",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D03.08",
+          "fr": "Approfondir culture in vitro, cryoconservation et édition génomique",
+          "tn": "تعمّق الإكثار المخبري والحفظ بالتجميد وتعديل الجينوم",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "titre_fr": "Histoire, géographie et patrimoine",
+      "titre_tn": "التاريخ والجغرافيا والتراث",
+      "supports": [
+        {
+          "code": "E01",
+          "fr": "encyclopedie/fr/E01-histoire-geographie-patrimoine.md",
+          "tn": "encyclopedie/tn/E01-histoire-geographie-patrimoine.md"
+        },
+        {
+          "code": "E02",
+          "fr": "encyclopedie/fr/E02-genetique-selection-recherche.md",
+          "tn": "encyclopedie/tn/E02-genetique-selection-recherche.md"
+        }
+      ],
+      "preuve_fr": "Rédiger une monographie distinguant archives, témoignages, génétique et hypothèses.",
+      "preuve_tn": "تكتب دراسة تفرّق الأرشيف والشهادات والوراثة والفرضيات.",
+      "competences": [
+        {
+          "id": "D04.01",
+          "fr": "Expliquer domestication, diffusion et diversification",
+          "tn": "تفسّر التدجين والانتشار والتنوّع",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D04.02",
+          "fr": "Évaluer la portée d’un indice archéologique ou génétique",
+          "tn": "تقيّم حدود دليل أثري ولا وراثي",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D04.03",
+          "fr": "Construire une chronologie documentée d’une exploitation",
+          "tn": "تبني تسلسل زمني موثّق لمستغلة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D04.04",
+          "fr": "Comparer territoires, systèmes et unités statistiques",
+          "tn": "تقارن الجهات والأنظمة والوحدات الإحصائية",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D04.05",
+          "fr": "Distinguer production, consommation, stock et commerce",
+          "tn": "تفرّق الإنتاج والاستهلاك والمخزون والتجارة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D04.06",
+          "fr": "Documenter vocabulaire et savoir-faire locaux",
+          "tn": "توثّق الكلمات والمعارف المحلية",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D04.07",
+          "fr": "Évaluer les limites d’une estimation d’âge d’un arbre",
+          "tn": "تقيّم حدود تقدير عمر شجرة",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D04.08",
+          "fr": "Approfondir archéologie, archives régionales et histoire des techniques",
+          "tn": "تعمّق الآثار والأرشيف الجهوي وتاريخ التقنيات",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "titre_fr": "Agroclimatologie et stress",
+      "titre_tn": "المناخ الفلاحي والإجهاد",
+      "supports": [
+        {
+          "code": "04",
+          "fr": "formation/fr/04-climat.md",
+          "tn": "formation/tn/04-climat.md"
+        },
+        {
+          "code": "A02",
+          "fr": "approfondissements/fr/A02-diagnostic-sol-climat-conception.md",
+          "tn": "approfondissements/tn/A02-diagnostic-sol-climat-conception.md"
+        },
+        {
+          "code": "A05",
+          "fr": "approfondissements/fr/A05-irrigation-bilan-hydraulique.md",
+          "tn": "approfondissements/tn/A05-irrigation-bilan-hydraulique.md"
+        },
+        {
+          "code": "E03",
+          "fr": "encyclopedie/fr/E03-ecologie-climat-ressources.md",
+          "tn": "encyclopedie/tn/E03-ecologie-climat-ressources.md"
+        }
+      ],
+      "preuve_fr": "Analyser une série météo et tester la robustesse d’un projet à plusieurs scénarios.",
+      "preuve_tn": "تحلّل سلسلة طقس وتختبر مشروع بعدّة سيناريوهات.",
+      "competences": [
+        {
+          "id": "D05.01",
+          "fr": "Contrôler unités, pas de temps et lacunes météorologiques",
+          "tn": "تراجع الوحدات والخطوة الزمنية ونواقص الطقس",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D05.02",
+          "fr": "Relier pluie, infiltration, stockage et demande climatique",
+          "tn": "تربط المطر والتسرب والخزن والطلب المناخي",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D05.03",
+          "fr": "Calculer un bilan à partir d’ET0 et coefficients explicités",
+          "tn": "تحسب bilan من ET0 ومعاملات مفسّرة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D05.04",
+          "fr": "Interpréter gel, chaleur et épisodes aux stades sensibles",
+          "tn": "تفسّر البرد والسخانة في المراحل الحساسة",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D05.05",
+          "fr": "Comprendre froid hivernal, floraison et limites des modèles",
+          "tn": "تفهم برد الشتاء والإزهار وحدود النماذج",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D05.06",
+          "fr": "Évaluer vent, rayonnement, humidité et microclimat",
+          "tn": "تقيّم الريح والإشعاع والرطوبة والمناخ المحلي",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D05.07",
+          "fr": "Distinguer météo, climat, projection et scénario de gestion",
+          "tn": "تفرّق الطقس والمناخ والتوقع وسيناريو التسيير",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D05.08",
+          "fr": "Tester deux années sèches successives avec continuité du stock",
+          "tn": "تختبر عامين جفاف متتالين مع متابعة مخزون الماء",
+          "couverture": "dossier"
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "titre_fr": "Pédologie et qualité du sol",
+      "titre_tn": "علم التربة وجودتها",
+      "supports": [
+        {
+          "code": "05",
+          "fr": "formation/fr/05-sol.md",
+          "tn": "formation/tn/05-sol.md"
+        },
+        {
+          "code": "A02",
+          "fr": "approfondissements/fr/A02-diagnostic-sol-climat-conception.md",
+          "tn": "approfondissements/tn/A02-diagnostic-sol-climat-conception.md"
+        },
+        {
+          "code": "A06",
+          "fr": "approfondissements/fr/A06-analyses-nutrition-fertilisation.md",
+          "tn": "approfondissements/tn/A06-analyses-nutrition-fertilisation.md"
+        },
+        {
+          "code": "E03",
+          "fr": "encyclopedie/fr/E03-ecologie-climat-ressources.md",
+          "tn": "encyclopedie/tn/E03-ecologie-climat-ressources.md"
+        }
+      ],
+      "preuve_fr": "Décrire des unités de sol, échantillonner et interpréter un profil multihorizons.",
+      "preuve_tn": "توصف وحدات التربة وتاخذ عينات وتفسّر طبقاتها.",
+      "competences": [
+        {
+          "id": "D06.01",
+          "fr": "Délimiter les unités homogènes avant prélèvement",
+          "tn": "تحدّد الوحدات المتجانسة قبل العيّنات",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D06.02",
+          "fr": "Décrire horizons, profondeur utile et obstacles racinaires",
+          "tn": "توصف الطبقات والعمق النافع وعوائق الجذور",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D06.03",
+          "fr": "Distinguer texture, structure, porosité et compaction",
+          "tn": "تفرّق القوام والبنية والمسام والانضغاط",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D06.04",
+          "fr": "Calculer réserve par horizon et volume accessible",
+          "tn": "تحسب مخزون كل طبقة والحجم المتاح",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D06.05",
+          "fr": "Lire méthodes, unités, pH, conductivité et carbonates",
+          "tn": "تقرا الطرق والوحدات وpH والناقلية والكربونات",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D06.06",
+          "fr": "Organiser prélèvement, identification et chaîne d’échantillons",
+          "tn": "تنظّم أخذ العينات وترقيمها وتتبعها",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D06.07",
+          "fr": "Interpréter matière organique, CEC et interactions biologiques",
+          "tn": "تفسّر المادة العضوية وCEC والتفاعلات البيولوجية",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D06.08",
+          "fr": "Approfondir microbiome, minéralogie et diagnostic de sol spécialisé",
+          "tn": "تعمّق ميكروبيوم التربة ومعادنها وتشخيصها المتخصص",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "titre_fr": "Ressource et qualité de l’eau",
+      "titre_tn": "مورد الماء وجودتو",
+      "supports": [
+        {
+          "code": "11",
+          "fr": "formation/fr/11-irrigation.md",
+          "tn": "formation/tn/11-irrigation.md"
+        },
+        {
+          "code": "A02",
+          "fr": "approfondissements/fr/A02-diagnostic-sol-climat-conception.md",
+          "tn": "approfondissements/tn/A02-diagnostic-sol-climat-conception.md"
+        },
+        {
+          "code": "A05",
+          "fr": "approfondissements/fr/A05-irrigation-bilan-hydraulique.md",
+          "tn": "approfondissements/tn/A05-irrigation-bilan-hydraulique.md"
+        },
+        {
+          "code": "A06",
+          "fr": "approfondissements/fr/A06-analyses-nutrition-fertilisation.md",
+          "tn": "approfondissements/tn/A06-analyses-nutrition-fertilisation.md"
+        }
+      ],
+      "preuve_fr": "Relier disponibilité, analyse d’eau, sol et contraintes de ressource.",
+      "preuve_tn": "تربط كمية الماء وتحليلو والتربة وحدود المورد.",
+      "competences": [
+        {
+          "id": "D07.01",
+          "fr": "Distinguer volume annuel, débit, saisonnalité et ressource durable",
+          "tn": "تفرّق الحجم السنوي والتدفق والموسمية واستدامة المورد",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D07.02",
+          "fr": "Lire un bulletin d’eau avec ses unités et limites",
+          "tn": "تقرا تحليل الماء ووحداتو وحدودو",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D07.03",
+          "fr": "Calculer et interpréter SAR avec les unités appropriées",
+          "tn": "تحسب وتفسّر SAR بالوحدات المناسبة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D07.04",
+          "fr": "Séparer salinité, sodicité et toxicités spécifiques",
+          "tn": "تفرّق الملوحة والصودية والسمّية الخاصة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D07.05",
+          "fr": "Évaluer filtration, colmatage, drainage et entretien",
+          "tn": "تقيّم التصفية والانسداد والصرف والصيانة",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D07.06",
+          "fr": "Intégrer les éléments nutritifs apportés par l’eau",
+          "tn": "تدمج العناصر الغذائية الموجودة في الماء",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D07.07",
+          "fr": "Comparer stockage, collecte de pluie et ressources alternatives",
+          "tn": "تقارن الخزن وتجميع المطر والموارد البديلة",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D07.08",
+          "fr": "Établir un dossier hydrogéologique et juridique de prélèvement",
+          "tn": "تبني ملف مياه جوفية وحقوق سحب حسب الحالة",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "titre_fr": "Irrigation, hydraulique et pilotage",
+      "titre_tn": "الري والهيدروليك والقيادة",
+      "supports": [
+        {
+          "code": "11",
+          "fr": "formation/fr/11-irrigation.md",
+          "tn": "formation/tn/11-irrigation.md"
+        },
+        {
+          "code": "A05",
+          "fr": "approfondissements/fr/A05-irrigation-bilan-hydraulique.md",
+          "tn": "approfondissements/tn/A05-irrigation-bilan-hydraulique.md"
+        },
+        {
+          "code": "E05",
+          "fr": "encyclopedie/fr/E05-machinisme-energie-securite.md",
+          "tn": "encyclopedie/tn/E05-machinisme-energie-securite.md"
+        }
+      ],
+      "preuve_fr": "Calculer un programme et vérifier qu’un réseau peut effectivement l’appliquer.",
+      "preuve_tn": "تحسب برنامج وتتثبت إن الشبكة تنجم تطبّقو.",
+      "competences": [
+        {
+          "id": "D08.01",
+          "fr": "Construire un bilan hydrique quotidien avec état initial",
+          "tn": "تبني bilan يومي بمخزون بداية معروف",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D08.02",
+          "fr": "Définir déclenchement, dose et révision après pluie",
+          "tn": "تحدّد وقت الري والكمية والتعديل بعد المطر",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D08.03",
+          "fr": "Convertir dose nette, dose brute, volume et durée",
+          "tn": "تحوّل الصافي والخام والحجم والمدة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D08.04",
+          "fr": "Mesurer débits, pression et uniformité de distribution",
+          "tn": "تقيس التدفق والضغط وتجانس التوزيع",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D08.05",
+          "fr": "Calculer secteurs, pertes de charge et hauteur manométrique",
+          "tn": "تحسب القطاعات وفقد الضغط وHMT",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D08.06",
+          "fr": "Lire un point de fonctionnement et son coût énergétique",
+          "tn": "تقرا نقطة عمل المضخة وكلفة الطاقة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D08.07",
+          "fr": "Concevoir fertigation, protections et maintenance du réseau",
+          "tn": "تصمّم التسميد بالماء وحماية وصيانة الشبكة",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D08.08",
+          "fr": "Comparer sondes, bilan, observation et automatismes de secours",
+          "tn": "تقارن المجسات والحساب والملاحظة والتصرف عند الخلل",
+          "couverture": "introduction"
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "titre_fr": "Nutrition et fertilisation",
+      "titre_tn": "التغذية والتسميد",
+      "supports": [
+        {
+          "code": "12",
+          "fr": "formation/fr/12-nutrition.md",
+          "tn": "formation/tn/12-nutrition.md"
+        },
+        {
+          "code": "13",
+          "fr": "formation/fr/13-fertilisation.md",
+          "tn": "formation/tn/13-fertilisation.md"
+        },
+        {
+          "code": "A06",
+          "fr": "approfondissements/fr/A06-analyses-nutrition-fertilisation.md",
+          "tn": "approfondissements/tn/A06-analyses-nutrition-fertilisation.md"
+        }
+      ],
+      "preuve_fr": "Construire une décision conditionnelle à partir de sol, eau, feuilles et production.",
+      "preuve_tn": "تبني قرار مشروط انطلاقاً من التربة والماء والورق والإنتاج.",
+      "competences": [
+        {
+          "id": "D09.01",
+          "fr": "Expliquer fonctions, mobilité, carences et excès des éléments",
+          "tn": "تفسّر دور العناصر وتنقلها ونقصها وزيادتها",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D09.02",
+          "fr": "Prélever des feuilles avec un protocole contextualisé",
+          "tn": "تاخو ورق ببروتوكول يناسب السياق",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D09.03",
+          "fr": "Comparer référentiels d’interprétation et résultats discordants",
+          "tn": "تقارن مراجع التفسير والنتائج المتعارضة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D09.04",
+          "fr": "Calculer stocks, exportations et crédits avec leurs hypothèses",
+          "tn": "تحسب المخزون والخروج والمساهمات بفرضياتها",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D09.05",
+          "fr": "Construire puis réviser un budget d’azote conditionnel",
+          "tn": "تبني وتراجع ميزانية آزوت مشروطة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D09.06",
+          "fr": "Convertir N, P, P2O5, K, K2O et masses de produits",
+          "tn": "تحوّل وحدات العناصر والأكاسيد وكتلة المنتوج",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D09.07",
+          "fr": "Raisonner fractionnement, placement, organique et fertigation",
+          "tn": "تقيّم التقسيم والموضع والعضوي والتسميد بالماء",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D09.08",
+          "fr": "Vérifier efficacité, antagonismes, pertes et réponse des arbres",
+          "tn": "تراجع الفعالية والتضاد والفواقد واستجابة الأشجار",
+          "couverture": "introduction"
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "titre_fr": "Conception de l’exploitation et systèmes",
+      "titre_tn": "تصميم المستغلة وأنظمة الغراسة",
+      "supports": [
+        {
+          "code": "06",
+          "fr": "formation/fr/06-etude-terrain.md",
+          "tn": "formation/tn/06-etude-terrain.md"
+        },
+        {
+          "code": "07",
+          "fr": "formation/fr/07-systemes-plantation.md",
+          "tn": "formation/tn/07-systemes-plantation.md"
+        },
+        {
+          "code": "A02",
+          "fr": "approfondissements/fr/A02-diagnostic-sol-climat-conception.md",
+          "tn": "approfondissements/tn/A02-diagnostic-sol-climat-conception.md"
+        },
+        {
+          "code": "A11",
+          "fr": "approfondissements/fr/A11-investissement-commercialisation.md",
+          "tn": "approfondissements/tn/A11-investissement-commercialisation.md"
+        }
+      ],
+      "preuve_fr": "Comparer deux plans chiffrés avec contraintes, phasage et décision motivée.",
+      "preuve_tn": "تقارن زوز خطط بالأرقام والقيود والمراحل وقرار مبرّر.",
+      "competences": [
+        {
+          "id": "D10.01",
+          "fr": "Passer de surface brute à surface réellement plantable",
+          "tn": "تحوّل المساحة الكل لمساحة قابلة للغراسة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D10.02",
+          "fr": "Dessiner accès, bordures, rangs et zones techniques",
+          "tn": "ترسم المداخل والحواشي والسطور والمناطق التقنية",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D10.03",
+          "fr": "Calculer les arbres à partir de la géométrie réelle",
+          "tn": "تحسب الأشجار من هندسة القطعة الحقيقية",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D10.04",
+          "fr": "Relier densité, variété, architecture, eau et machine",
+          "tn": "تربط الكثافة والصنف والشكل والماء والآلة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D10.05",
+          "fr": "Comparer pluvial, irrigué, traditionnel, intensif et haie",
+          "tn": "تقارن البعلي والمسقي والأنظمة التقليدية والمكثفة والسياج",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D10.06",
+          "fr": "Phaser une plantation selon ressources et risques",
+          "tn": "تقسّم الغراسة لمراحل حسب الموارد والمخاطر",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D10.07",
+          "fr": "Définir critères d’arrêt, report ou réduction du projet",
+          "tn": "تحدّد متى توقف ولا تأخر ولا تصغّر المشروع",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D10.08",
+          "fr": "Approfondir topographie, ouvrages et permis propres au site",
+          "tn": "تعمّق الطبوغرافيا والمنشآت والتراخيص الخاصة بالموقع",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "titre_fr": "Pépinière, multiplication et installation",
+      "titre_tn": "المشتلة والإكثار والغراسة",
+      "supports": [
+        {
+          "code": "08",
+          "fr": "formation/fr/08-pepiniere.md",
+          "tn": "formation/tn/08-pepiniere.md"
+        },
+        {
+          "code": "09",
+          "fr": "formation/fr/09-plantation.md",
+          "tn": "formation/tn/09-plantation.md"
+        },
+        {
+          "code": "A04",
+          "fr": "approfondissements/fr/A04-pepiniere-plantation-jeunes-arbres.md",
+          "tn": "approfondissements/tn/A04-pepiniere-plantation-jeunes-arbres.md"
+        },
+        {
+          "code": "E02",
+          "fr": "encyclopedie/fr/E02-genetique-selection-recherche.md",
+          "tn": "encyclopedie/tn/E02-genetique-selection-recherche.md"
+        }
+      ],
+      "preuve_fr": "Réceptionner un lot documenté et suivre l’installation avec mesures et décisions.",
+      "preuve_tn": "تستلم دفعة موثّقة وتتابع الغراسة بقياسات وقرارات.",
+      "competences": [
+        {
+          "id": "D11.01",
+          "fr": "Comparer semis, bouturage, greffage et matériel cloné",
+          "tn": "تقارن البذرة والعقلة والتطعيم والإكثار الخضري",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D11.02",
+          "fr": "Définir identité, état sanitaire et traçabilité d’un lot",
+          "tn": "تحدّد هوية وصحة وتتبع الدفعة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D11.03",
+          "fr": "Échantillonner et décider l’acceptation d’une livraison",
+          "tn": "تراقب بعينة وتقرّر قبول التسليم",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D11.04",
+          "fr": "Reconnaître défauts de motte, racines et collet",
+          "tn": "تتعرّف عيوب الكتلة والجذور والرقبة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D11.05",
+          "fr": "Préparer plantation, positionnement et contrôle initial",
+          "tn": "تحضّر الغراسة والموضع والمراقبة الأولية",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D11.06",
+          "fr": "Suivre reprise, croissance, mortalité et remplacement",
+          "tn": "تتابع الانطلاق والنمو والموت والتعويض",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D11.07",
+          "fr": "Organiser acclimatation et conduite des jeunes arbres",
+          "tn": "تنظّم التأقلم وخدمة الأشجار الصغيرة",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D11.08",
+          "fr": "Maîtriser une production commerciale en pépinière par protocoles validés",
+          "tn": "تتقن إنتاج مشتلة تجارية ببروتوكولات مصادق عليها",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "titre_fr": "Architecture, taille et rénovation",
+      "titre_tn": "شكل الشجرة والتقليم والتجديد",
+      "supports": [
+        {
+          "code": "10",
+          "fr": "formation/fr/10-taille.md",
+          "tn": "formation/tn/10-taille.md"
+        },
+        {
+          "code": "A03",
+          "fr": "approfondissements/fr/A03-taille-architecture-renovation.md",
+          "tn": "approfondissements/tn/A03-taille-architecture-renovation.md"
+        }
+      ],
+      "preuve_fr": "Justifier puis faire observer une intervention et son suivi sur plusieurs campagnes.",
+      "preuve_tn": "تبرّر تدخل ويتراقب تطبيقو وتتابعو على حملات.",
+      "competences": [
+        {
+          "id": "D12.01",
+          "fr": "Lire axes, concurrence, renouvellement et lumière",
+          "tn": "تقرا المحاور والتنافس والتجديد والضوء",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D12.02",
+          "fr": "Identifier bois productif et objectifs d’intervention",
+          "tn": "تحدّد الخشب المنتج وهدف التدخل",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D12.03",
+          "fr": "Choisir conservation, éclaircie ou raccourcissement",
+          "tn": "تختار الإبقاء ولا التخفيف ولا التقصير",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D12.04",
+          "fr": "Construire une formation progressive adaptée au système",
+          "tn": "تبني تشكيل تدريجي يناسب النظام",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D12.05",
+          "fr": "Planifier entretien selon charge, vigueur et ressources",
+          "tn": "تخطط الصيانة حسب الحمولة والنمو والموارد",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D12.06",
+          "fr": "Phaser une rénovation et sélectionner la repousse",
+          "tn": "تقسّم التجديد وتختار النمو الجديد",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D12.07",
+          "fr": "Observer geste, qualité de coupe et sécurité",
+          "tn": "تقيّم الحركة وجودة القطع والسلامة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D12.08",
+          "fr": "Mesurer travail, coût et réponse différée de l’arbre",
+          "tn": "تقيس الخدمة والكلفة ورد فعل الشجرة بعد وقت",
+          "couverture": "dossier"
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "titre_fr": "Agroécologie, sols vivants et environnement",
+      "titre_tn": "الزراعة البيئية والتربة الحية والمحيط",
+      "supports": [
+        {
+          "code": "14",
+          "fr": "formation/fr/14-entretien-sol.md",
+          "tn": "formation/tn/14-entretien-sol.md"
+        },
+        {
+          "code": "E03",
+          "fr": "encyclopedie/fr/E03-ecologie-climat-ressources.md",
+          "tn": "encyclopedie/tn/E03-ecologie-climat-ressources.md"
+        },
+        {
+          "code": "A10",
+          "fr": "approfondissements/fr/A10-olives-table-coproduits.md",
+          "tn": "approfondissements/tn/A10-olives-table-coproduits.md"
+        }
+      ],
+      "preuve_fr": "Évaluer deux pratiques avec eau, érosion, biodiversité, coûts et incertitudes.",
+      "preuve_tn": "تقيّم زوز ممارسات بالماء والتعرية والتنوع والكلفة والحدود.",
+      "competences": [
+        {
+          "id": "D13.01",
+          "fr": "Comparer couvert, travail du sol et résidus selon le contexte",
+          "tn": "تقارن الغطاء وخدمة التربة والبقايا حسب السياق",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D13.02",
+          "fr": "Mesurer ruissellement et érosion sans extrapolation abusive",
+          "tn": "تقيس الجريان والتعرية من غير تعميم غالط",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D13.03",
+          "fr": "Définir un protocole de biodiversité et ses limites",
+          "tn": "تحدّد بروتوكول تنوّع وحدودو",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D13.04",
+          "fr": "Raisonner haies, agroforesterie et association avec élevage",
+          "tn": "تقيّم السياجات والجمع بين الأشجار والزراعات والتربية",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D13.05",
+          "fr": "Calculer stock et variation de carbone avec unités cohérentes",
+          "tn": "تحسب مخزون وتغير الكربون بوحدات متناسقة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D13.06",
+          "fr": "Distinguer bilan, analyse de cycle de vie et crédit carbone",
+          "tn": "تفرّق الحساب وACV ورصيد الكربون",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D13.07",
+          "fr": "Évaluer pollutions, effluents et ressources à l’échelle du système",
+          "tn": "تقيّم التلوث والسوائل والموارد في المنظومة",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D13.08",
+          "fr": "Conduire une certification environnementale ou une ACV complète",
+          "tn": "تنجز شهادة بيئية ولا ACV كاملة",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "titre_fr": "Ravageurs, maladies et biosécurité",
+      "titre_tn": "الآفات والأمراض والحماية الصحية",
+      "supports": [
+        {
+          "code": "15",
+          "fr": "formation/fr/15-ravageurs.md",
+          "tn": "formation/tn/15-ravageurs.md"
+        },
+        {
+          "code": "16",
+          "fr": "formation/fr/16-maladies.md",
+          "tn": "formation/tn/16-maladies.md"
+        },
+        {
+          "code": "A07",
+          "fr": "approfondissements/fr/A07-diagnostic-protection-integree.md",
+          "tn": "approfondissements/tn/A07-diagnostic-protection-integree.md"
+        }
+      ],
+      "preuve_fr": "Diagnostiquer plusieurs cas en séparant symptômes, causes et confirmation.",
+      "preuve_tn": "تشخّص حالات وتفرّق الأعراض والأسباب والتأكيد.",
+      "competences": [
+        {
+          "id": "D14.01",
+          "fr": "Reconnaître les ravageurs prioritaires et leurs stades",
+          "tn": "تتعرّف الآفات الأساسية ومراحلها",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D14.02",
+          "fr": "Reconnaître les principales maladies foliaires, du bois et des racines",
+          "tn": "تتعرّف أهم أمراض الورق والخشب والجذور",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D14.03",
+          "fr": "Construire un diagnostic différentiel biotique et abiotique",
+          "tn": "تبني تشخيص يفرّق الأسباب الحية وغير الحية",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D14.04",
+          "fr": "Échantillonner fruits, feuilles, bois ou racines selon la question",
+          "tn": "تاخو عينات مناسبة من الثمر والورق والخشب والجذور",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D14.05",
+          "fr": "Distinguer capture, activité, incidence, sévérité et pertes",
+          "tn": "تفرّق المصيد والنشاط والانتشار والشدة والخسارة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D14.06",
+          "fr": "Interpréter résultats de laboratoire et tests négatifs",
+          "tn": "تفسّر نتائج المخبر والاختبار السلبي",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D14.07",
+          "fr": "Organiser prévention, hygiène et circulation du matériel",
+          "tn": "تنظّم الوقاية والنظافة وتنقل المادة النباتية",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D14.08",
+          "fr": "Maîtriser atlas local, organismes réglementés et diagnostic spécialisé",
+          "tn": "تتقن أطلس محلّي والآفات المنظمة والتشخيص المتخصص",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "titre_fr": "Protection intégrée et application",
+      "titre_tn": "الحماية المندمجة وجودة التطبيق",
+      "supports": [
+        {
+          "code": "17",
+          "fr": "formation/fr/17-protection-integree.md",
+          "tn": "formation/tn/17-protection-integree.md"
+        },
+        {
+          "code": "A07",
+          "fr": "approfondissements/fr/A07-diagnostic-protection-integree.md",
+          "tn": "approfondissements/tn/A07-diagnostic-protection-integree.md"
+        }
+      ],
+      "preuve_fr": "Dérouler observation, décision, préparation, application contrôlée et vérification.",
+      "preuve_tn": "تنجز الملاحظة والقرار والتحضير والتطبيق المراقب والتثبّت.",
+      "competences": [
+        {
+          "id": "D15.01",
+          "fr": "Construire une surveillance représentative de la parcelle",
+          "tn": "تبني مراقبة تمثّل القطعة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D15.02",
+          "fr": "Relier décision au risque, au stade et à un critère justifié",
+          "tn": "تربط القرار بالخطر والمرحلة ومعيار مبرّر",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D15.03",
+          "fr": "Comparer prévention, méthodes physiques et régulation biologique",
+          "tn": "تقارن الوقاية والطرق الفيزيائية والتنظيم البيولوجي",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D15.04",
+          "fr": "Vérifier produit, usage, étiquette et autorisation locale",
+          "tn": "تراجع المنتوج والاستعمال والوسم والترخيص المحلي",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D15.05",
+          "fr": "Calibrer à l’eau claire volume, débit, vitesse et couverture",
+          "tn": "تعاير بالماء الحجم والتدفق والسرعة والتغطية",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D15.06",
+          "fr": "Calculer selon les unités réelles de l’étiquette",
+          "tn": "تحسب حسب وحدات الوسم الحقيقية",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D15.07",
+          "fr": "Raisonner résistance, auxiliaires, dérive et résidus",
+          "tn": "تقيّم المقاومة والنافعين والانجراف والبقايا",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D15.08",
+          "fr": "Tracer l’intervention et vérifier son résultat",
+          "tn": "توثّق التدخل وتتثبت من النتيجة",
+          "couverture": "dossier"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "titre_fr": "Machinisme, énergie et travail",
+      "titre_tn": "الآلات والطاقة والعمل",
+      "supports": [
+        {
+          "code": "E05",
+          "fr": "encyclopedie/fr/E05-machinisme-energie-securite.md",
+          "tn": "encyclopedie/tn/E05-machinisme-energie-securite.md"
+        },
+        {
+          "code": "A03",
+          "fr": "approfondissements/fr/A03-taille-architecture-renovation.md",
+          "tn": "approfondissements/tn/A03-taille-architecture-renovation.md"
+        },
+        {
+          "code": "A08",
+          "fr": "approfondissements/fr/A08-maturite-recolte-rendements.md",
+          "tn": "approfondissements/tn/A08-maturite-recolte-rendements.md"
+        },
+        {
+          "code": "A11",
+          "fr": "approfondissements/fr/A11-investissement-commercialisation.md",
+          "tn": "approfondissements/tn/A11-investissement-commercialisation.md"
+        }
+      ],
+      "preuve_fr": "Comparer des équipements sur un chantier mesuré et un coût complet.",
+      "preuve_tn": "تقارن معدات على خدمة مقاسة وكلفة كاملة.",
+      "competences": [
+        {
+          "id": "D16.01",
+          "fr": "Définir les contraintes du chantier avant achat",
+          "tn": "تحدّد قيود الخدمة قبل الشراء",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D16.02",
+          "fr": "Mesurer capacités d’équipe, de machine et heures-personnes",
+          "tn": "تقيس قدرة الفريق والآلة وساعات-أشخاص",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D16.03",
+          "fr": "Calculer énergie, batterie et autonomie conditionnelle",
+          "tn": "تحسب الطاقة والبطارية والمدة بفرضيات",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D16.04",
+          "fr": "Relier pompage, hydraulique et consommation",
+          "tn": "تربط الضخ والهيدروليك والاستهلاك",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D16.05",
+          "fr": "Comparer moteur, électrique, solaire et stockage",
+          "tn": "تقارن المحرك والكهرباء والشمس والخزن",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D16.06",
+          "fr": "Organiser entretien, pièces, pannes et secours",
+          "tn": "تنظّم الصيانة والقطع والأعطال والبديل",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D16.07",
+          "fr": "Évaluer bruit, vibrations, ergonomie et circulation",
+          "tn": "تقيّم الضجيج والاهتزاز ووضعية العمل والتنقل",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D16.08",
+          "fr": "Valider installations, engins et interventions par les qualifications requises",
+          "tn": "تثبت التجهيزات والتدخلات بالمؤهلات اللازمة",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "titre_fr": "Production, maturité et récolte",
+      "titre_tn": "الإنتاج والنضج والجني",
+      "supports": [
+        {
+          "code": "18",
+          "fr": "formation/fr/18-productivite.md",
+          "tn": "formation/tn/18-productivite.md"
+        },
+        {
+          "code": "19",
+          "fr": "formation/fr/19-recolte.md",
+          "tn": "formation/tn/19-recolte.md"
+        },
+        {
+          "code": "20",
+          "fr": "formation/fr/20-rendement-huile.md",
+          "tn": "formation/tn/20-rendement-huile.md"
+        },
+        {
+          "code": "A08",
+          "fr": "approfondissements/fr/A08-maturite-recolte-rendements.md",
+          "tn": "approfondissements/tn/A08-maturite-recolte-rendements.md"
+        }
+      ],
+      "preuve_fr": "Défendre une date et un chantier de récolte à partir d’échantillons et de coûts.",
+      "preuve_tn": "تبرّر تاريخ وطريقة الجني بالعينات والكلفة.",
+      "competences": [
+        {
+          "id": "D17.01",
+          "fr": "Estimer charge et récolte avec unités et incertitude",
+          "tn": "تقدّر الحمولة والصابة بوحدات وحدود",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D17.02",
+          "fr": "Concevoir un échantillonnage répété de maturité",
+          "tn": "تصمّم عينات نضج متكررة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D17.03",
+          "fr": "Interpréter coloration, masse, humidité et huile",
+          "tn": "تفسّر اللون والكتلة والرطوبة والزيت",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D17.04",
+          "fr": "Comparer dates selon quantité, qualité et logistique",
+          "tn": "تقارن التواريخ بالكمية والجودة والتنظيم",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D17.05",
+          "fr": "Mesurer récupération, fruits restants et blessures",
+          "tn": "تقيس الاسترجاع والثمر الباقي والجروح",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D17.06",
+          "fr": "Calculer rendement frais, sec, industriel et récupération",
+          "tn": "تحسب المردود الطازج والجاف والصناعي والاسترجاع",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D17.07",
+          "fr": "Convertir kg, litres et conventions locales explicitement",
+          "tn": "تحوّل الكغ واللترات والاتفاقات المحلية بوضوح",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D17.08",
+          "fr": "Comparer prévision, pesée et bilan final de campagne",
+          "tn": "تقارن التوقع والوزن وحصيلة الحملة",
+          "couverture": "dossier"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "titre_fr": "Huilerie, procédés et maîtrise industrielle",
+      "titre_tn": "المعصرة والتحويل والقيادة الصناعية",
+      "supports": [
+        {
+          "code": "21",
+          "fr": "formation/fr/21-huilerie.md",
+          "tn": "formation/tn/21-huilerie.md"
+        },
+        {
+          "code": "A09",
+          "fr": "approfondissements/fr/A09-huilerie-analyses-qualite.md",
+          "tn": "approfondissements/tn/A09-huilerie-analyses-qualite.md"
+        }
+      ],
+      "preuve_fr": "Établir un bilan matière et un essai de réglage avec critères de quantité et qualité.",
+      "preuve_tn": "تبني bilan مادة وتجربة إعدادات تقيس الكمية والجودة.",
+      "competences": [
+        {
+          "id": "D18.01",
+          "fr": "Décrire réception, nettoyage, broyage, malaxage et séparation",
+          "tn": "توصف الاستلام والتنظيف والطحن والعجن والفصل",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D18.02",
+          "fr": "Relier propriétés de pâte et choix de réglages",
+          "tn": "تربط خصائص العجينة باختيار الإعدادات",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D18.03",
+          "fr": "Construire un bilan huile-eau-solides avec analyses des sorties",
+          "tn": "تبني bilan زيت وماء ومواد صلبة بتحليل المخارج",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D18.04",
+          "fr": "Identifier pertes expliquées et pertes non expliquées",
+          "tn": "تحدّد الفواقد المفسّرة وغير المفسّرة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D18.05",
+          "fr": "Organiser un essai de ligne sans confondre fruit et réglage",
+          "tn": "تنظّم تجربة خط من غير خلط الثمر بالإعداد",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D18.06",
+          "fr": "Calculer capacité, files d’attente et changements de lots",
+          "tn": "تحسب القدرة والانتظار وتبديل الدفعات",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D18.07",
+          "fr": "Maîtriser nettoyage, maintenance et séparation des flux",
+          "tn": "تتحكم في التنظيف والصيانة وفصل التدفقات",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D18.08",
+          "fr": "Concevoir une installation industrielle et ses validations complètes",
+          "tn": "تصمّم مصنع وعمليات تثبّتو الكاملة",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "titre_fr": "Chimie, authenticité, sensoriel et conservation",
+      "titre_tn": "الكيمياء والأصالة والتذوق والحفظ",
+      "supports": [
+        {
+          "code": "22",
+          "fr": "formation/fr/22-chimie-huile.md",
+          "tn": "formation/tn/22-chimie-huile.md"
+        },
+        {
+          "code": "23",
+          "fr": "formation/fr/23-qualite-degustation.md",
+          "tn": "formation/tn/23-qualite-degustation.md"
+        },
+        {
+          "code": "24",
+          "fr": "formation/fr/24-stockage-conditionnement.md",
+          "tn": "formation/tn/24-stockage-conditionnement.md"
+        },
+        {
+          "code": "A09",
+          "fr": "approfondissements/fr/A09-huilerie-analyses-qualite.md",
+          "tn": "approfondissements/tn/A09-huilerie-analyses-qualite.md"
+        }
+      ],
+      "preuve_fr": "Interpréter un dossier de lot en distinguant établi, non testé et non conforme.",
+      "preuve_tn": "تفسّر ملف دفعة وتفرّق المثبت وغير المختبر وغير المطابق.",
+      "competences": [
+        {
+          "id": "D19.01",
+          "fr": "Expliquer lipides, composés mineurs, hydrolyse et oxydation",
+          "tn": "تفسّر الدهون والمركبات الصغرى والتحلل والأكسدة",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D19.02",
+          "fr": "Lire acidité, peroxydes, UV et unités des bulletins",
+          "tn": "تقرا الحموضة والبيروكسيد وUV ووحدات التحليل",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D19.03",
+          "fr": "Distinguer qualité, catégorie, authenticité et sécurité",
+          "tn": "تفرّق الجودة والفئة والأصالة والسلامة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D19.04",
+          "fr": "Comprendre chromatographie, stérols et profils d’authenticité",
+          "tn": "تفهم الكروماتوغرافيا والستيرولات وبروفيل الأصالة",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D19.05",
+          "fr": "Interpréter un résultat avec méthode, incertitude et référentiel",
+          "tn": "تفسّر نتيجة بطريقتها وعدم يقينها ومرجعها",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D19.06",
+          "fr": "Organiser entraînement sensoriel et contrôle des biais",
+          "tn": "تنظّم تدريب تذوق ومراقبة الانحياز",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D19.07",
+          "fr": "Suivre stockage, emballage, oxygène et évolution du lot",
+          "tn": "تتابع الخزن والعبوة والأكسجين وتغير الدفعة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D19.08",
+          "fr": "Acquérir la pratique qualifiée de jury ou de laboratoire spécialisé",
+          "tn": "تكتسب ممارسة مؤهلة في جوري ولا مخبر متخصص",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "titre_fr": "Olives de table et coproduits",
+      "titre_tn": "زيتون المائدة والمنتجات الثانوية",
+      "supports": [
+        {
+          "code": "25",
+          "fr": "formation/fr/25-olives-table-coproduits.md",
+          "tn": "formation/tn/25-olives-table-coproduits.md"
+        },
+        {
+          "code": "A10",
+          "fr": "approfondissements/fr/A10-olives-table-coproduits.md",
+          "tn": "approfondissements/tn/A10-olives-table-coproduits.md"
+        },
+        {
+          "code": "E03",
+          "fr": "encyclopedie/fr/E03-ecologie-climat-ressources.md",
+          "tn": "encyclopedie/tn/E03-ecologie-climat-ressources.md"
+        }
+      ],
+      "preuve_fr": "Analyser une fabrication validée et un projet de valorisation sur des données complètes.",
+      "preuve_tn": "تحلّل تصنيع مصادق عليه ومشروع تثمين بمعطيات كاملة.",
+      "competences": [
+        {
+          "id": "D20.01",
+          "fr": "Comparer grandes familles de préparation des olives de table",
+          "tn": "تقارن العائلات الرئيسية لتحضير زيتون المائدة",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D20.02",
+          "fr": "Distinguer désamérisation, fermentation et stabilisation",
+          "tn": "تفرّق نزع المرارة والتخمير والتثبيت",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D20.03",
+          "fr": "Lire séries de pH, acidité, sel et température avec méthode",
+          "tn": "تقرا سلاسل pH والحموضة والملح والحرارة بالطريقة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D20.04",
+          "fr": "Distinguer dérive, alerte et critère de libération validé",
+          "tn": "تفرّق الانحراف والتنبيه وشرط القبول المصادق عليه",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D20.05",
+          "fr": "Calculer bilan de tri, rendement et traçabilité",
+          "tn": "تحسب الفرز والمردود والتتبع",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D20.06",
+          "fr": "Caractériser coproduits sur bases humide et sèche",
+          "tn": "توصف المنتجات الثانوية على أساس رطب وجاف",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D20.07",
+          "fr": "Comparer valorisation, coûts, contrôle final et débouché",
+          "tn": "تقارن التثمين والكلفة والمراقبة والسوق",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D20.08",
+          "fr": "Valider microbiologie, procédés thermiques, énergie et usages spécialisés",
+          "tn": "تصادق على الميكروبيولوجيا والحرارة والطاقة والاستعمالات المتخصصة",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "titre_fr": "Économie, gestion et commercialisation",
+      "titre_tn": "الاقتصاد والتسيير والتسويق",
+      "supports": [
+        {
+          "code": "26",
+          "fr": "formation/fr/26-economie.md",
+          "tn": "formation/tn/26-economie.md"
+        },
+        {
+          "code": "27",
+          "fr": "formation/fr/27-commercialisation.md",
+          "tn": "formation/tn/27-commercialisation.md"
+        },
+        {
+          "code": "30",
+          "fr": "formation/fr/30-gestion-exploitation.md",
+          "tn": "formation/tn/30-gestion-exploitation.md"
+        },
+        {
+          "code": "A11",
+          "fr": "approfondissements/fr/A11-investissement-commercialisation.md",
+          "tn": "approfondissements/tn/A11-investissement-commercialisation.md"
+        }
+      ],
+      "preuve_fr": "Présenter investissement, trésorerie, choix de matériel et offre avec scénarios.",
+      "preuve_tn": "تقدّم استثمار وسيولة واختيار معدات وعرض مع سيناريوهات.",
+      "competences": [
+        {
+          "id": "D21.01",
+          "fr": "Calculer coûts complets, marges et seuils sur des unités cohérentes",
+          "tn": "تحسب الكلفة والمساهمة والتعادل بنفس الوحدات",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D21.02",
+          "fr": "Séparer résultat, amortissement, financement et trésorerie",
+          "tn": "تفرّق النتيجة والاستهلاك المحاسبي والتمويل والسيولة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D21.03",
+          "fr": "Calculer VAN et TRI et expliquer leurs limites",
+          "tn": "تحسب VAN وTRI وتفسّر حدودهم",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D21.04",
+          "fr": "Construire scénarios de rendement, prix et capacité",
+          "tn": "تبني سيناريوهات محصول وسعر وقدرة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D21.05",
+          "fr": "Comparer achat, location, prestation et fenêtre de travail",
+          "tn": "تقارن الشراء والكراء والمقاول ومدة الخدمة المتاحة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D21.06",
+          "fr": "Construire offre, prix livré, acompte et besoin de financement",
+          "tn": "تبني عرض وسعر واصل وتسبقة وحاجة تمويل",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D21.07",
+          "fr": "Organiser équipes, contrats, achats, stocks et indicateurs",
+          "tn": "تنظّم الفريق والعقود والشراء والمخزون والمؤشرات",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D21.08",
+          "fr": "Approfondir fiscalité, assurance, financement et développement de marque",
+          "tn": "تعمّق الجباية والتأمين والتمويل وتطوير العلامة",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "titre_fr": "Droit, certification et filière internationale",
+      "titre_tn": "القانون والشهادات والقطاع الدولي",
+      "supports": [
+        {
+          "code": "27",
+          "fr": "formation/fr/27-commercialisation.md",
+          "tn": "formation/tn/27-commercialisation.md"
+        },
+        {
+          "code": "30",
+          "fr": "formation/fr/30-gestion-exploitation.md",
+          "tn": "formation/tn/30-gestion-exploitation.md"
+        },
+        {
+          "code": "E06",
+          "fr": "encyclopedie/fr/E06-filiere-droit-certification.md",
+          "tn": "encyclopedie/tn/E06-filiere-droit-certification.md"
+        },
+        {
+          "code": "A09",
+          "fr": "approfondissements/fr/A09-huilerie-analyses-qualite.md",
+          "tn": "approfondissements/tn/A09-huilerie-analyses-qualite.md"
+        }
+      ],
+      "preuve_fr": "Constituer un dossier daté de conformité et simuler une traçabilité complète.",
+      "preuve_tn": "تبني ملف مطابقة مؤرخ وتجرّب تتبع كامل.",
+      "competences": [
+        {
+          "id": "D22.01",
+          "fr": "Distinguer norme, loi, contrat, certification et accréditation",
+          "tn": "تفرّق المعيار والقانون والعقد والشهادة والاعتماد",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D22.02",
+          "fr": "Identifier texte, version, pays, produit et acteur responsable",
+          "tn": "تحدّد النص والنسخة والبلاد والمنتوج والمسؤول",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D22.03",
+          "fr": "Construire un dossier biologique avec périmètre et preuves",
+          "tn": "تبني ملف بيولوجي بمجالو وأدلتو",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D22.04",
+          "fr": "Revoir une étiquette et chaque allégation avec sa preuve",
+          "tn": "تراجع الوسم وكل ادعاء بدليلو",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D22.05",
+          "fr": "Établir bilan matière, généalogie de lots et simulation de rappel",
+          "tn": "تبني bilan وتتبع نسب الدفعات ومحاكاة سحب",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D22.06",
+          "fr": "Organiser documents de vente, transport, origine et importation",
+          "tn": "تنظّم وثائق البيع والنقل والأصل والتوريد",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D22.07",
+          "fr": "Établir droits fonciers, eau, installations et rejets pour un site réel",
+          "tn": "تثبت حقوق الأرض والماء والتجهيزات والتصريف لموقع حقيقي",
+          "couverture": "repere"
+        },
+        {
+          "id": "D22.08",
+          "fr": "Maîtriser les dossiers de chaque pays et régime d’export visé",
+          "tn": "تتقن ملفات كل بلد ونظام تصدير مستهدف",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "titre_fr": "Alimentation, santé, artisanat et usages",
+      "titre_tn": "الغذاء والصحة والحرف والاستعمالات",
+      "supports": [
+        {
+          "code": "E04",
+          "fr": "encyclopedie/fr/E04-alimentation-sante-usages.md",
+          "tn": "encyclopedie/tn/E04-alimentation-sante-usages.md"
+        },
+        {
+          "code": "E01",
+          "fr": "encyclopedie/fr/E01-histoire-geographie-patrimoine.md",
+          "tn": "encyclopedie/tn/E01-histoire-geographie-patrimoine.md"
+        },
+        {
+          "code": "23",
+          "fr": "formation/fr/23-qualite-degustation.md",
+          "tn": "formation/tn/23-qualite-degustation.md"
+        },
+        {
+          "code": "25",
+          "fr": "formation/fr/25-olives-table-coproduits.md",
+          "tn": "formation/tn/25-olives-table-coproduits.md"
+        }
+      ],
+      "preuve_fr": "Évaluer un usage, ses preuves, son procédé, ses coûts et sa destination.",
+      "preuve_tn": "تقيّم استعمال بأدلتو وطريقتو وكلفتو ووجهتو.",
+      "competences": [
+        {
+          "id": "D23.01",
+          "fr": "Distinguer aliment, extrait, cosmétique, matériau et combustible",
+          "tn": "تفرّق الغذاء والمستخلص والتجميل والمادة والوقود",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D23.02",
+          "fr": "Évaluer essai clinique, biomarqueur et expérience de laboratoire",
+          "tn": "تقيّم الدراسة السريرية والمؤشر وتجربة المخبر",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D23.03",
+          "fr": "Calculer énergie alimentaire sans confondre masse et volume",
+          "tn": "تحسب الطاقة الغذائية من غير خلط كتلة وحجم",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D23.04",
+          "fr": "Organiser une comparaison culinaire avec critères distincts",
+          "tn": "تنظّم مقارنة طبخ بمعايير منفصلة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D23.05",
+          "fr": "Comprendre chauffage, stabilité et limites des extrapolations",
+          "tn": "تفهم التسخين والثبات وحدود التعميم",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D23.06",
+          "fr": "Évaluer bois, séchage, objets et contact alimentaire",
+          "tn": "تقيّم الخشب والتجفيف والأجسام والتلامس الغذائي",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D23.07",
+          "fr": "Construire une prestation patrimoniale et son budget",
+          "tn": "تبني زيارة تراثية وميزانيتها",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D23.08",
+          "fr": "Maîtriser formulations, toxicologie et usages industriels spécialisés",
+          "tn": "تتقن التركيبات والسمية والاستعمالات الصناعية المتخصصة",
+          "couverture": "repere"
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "titre_fr": "Mesure, données, expérimentation et transmission",
+      "titre_tn": "القياس والمعطيات والتجربة ونقل المعرفة",
+      "supports": [
+        {
+          "code": "28",
+          "fr": "formation/fr/28-agriculture-precision.md",
+          "tn": "formation/tn/28-agriculture-precision.md"
+        },
+        {
+          "code": "29",
+          "fr": "formation/fr/29-experimentation.md",
+          "tn": "formation/tn/29-experimentation.md"
+        },
+        {
+          "code": "A12",
+          "fr": "approfondissements/fr/A12-experimentation-donnees.md",
+          "tn": "approfondissements/tn/A12-experimentation-donnees.md"
+        },
+        {
+          "code": "E02",
+          "fr": "encyclopedie/fr/E02-genetique-selection-recherche.md",
+          "tn": "encyclopedie/tn/E02-genetique-selection-recherche.md"
+        }
+      ],
+      "preuve_fr": "Analyser un jeu de données et défendre une conclusion reproductible avec ses limites.",
+      "preuve_tn": "تحلّل بيانات وتدافع على نتيجة قابلة للإعادة بحدودها.",
+      "competences": [
+        {
+          "id": "D24.01",
+          "fr": "Définir unité, méthode, étalonnage et traçabilité d’une mesure",
+          "tn": "تحدّد الوحدة والطريقة والمعايرة وتتبع القياس",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D24.02",
+          "fr": "Nettoyer des données sans effacer arbitrairement les anomalies",
+          "tn": "تنظّف البيانات من غير حذف اعتباطي للشذوذ",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D24.03",
+          "fr": "Distinguer témoin, randomisation, bloc et pseudo-réplication",
+          "tn": "تفرّق الشاهد والعشوائية والبلوك والتكرار الوهمي",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D24.04",
+          "fr": "Estimer effet, variabilité et incertitude dans un cas explicite",
+          "tn": "تقدّر التأثير والتفاوت وعدم اليقين في حالة واضحة",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D24.05",
+          "fr": "Relier résultat expérimental à un intérêt technique et économique",
+          "tn": "تربط النتيجة التجريبية بفائدة تقنية واقتصادية",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D24.06",
+          "fr": "Évaluer capteurs, SIG, télédétection et modèles prédictifs",
+          "tn": "تقيّم المجسات وSIG والاستشعار والنماذج",
+          "couverture": "introduction"
+        },
+        {
+          "id": "D24.07",
+          "fr": "Auditer une source et communiquer faits, hypothèses et limites",
+          "tn": "تراجع مصدر وتفسّر الوقائع والفرضيات والحدود",
+          "couverture": "dossier"
+        },
+        {
+          "id": "D24.08",
+          "fr": "Conduire recherche originale, validation externe et enseignement expert",
+          "tn": "تنجز بحث أصلي وتثبّت خارجي وتكوين اختصاصي",
+          "couverture": "repere"
+        }
+      ]
+    }
+  ]
+}

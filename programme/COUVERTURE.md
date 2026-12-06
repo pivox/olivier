@@ -1,4 +1,8 @@
-# Couverture des approfondissements / وين تلقى التفاصيل الزايدة
+# Couverture de la première édition / تغطية النسخة الأولى
+
+**Document historique de la première édition. Pour la couverture actuelle, consulter la [carte des savoirs](CARTE_SAVOIRS.md) et l’[état de couverture](ETAT_COUVERTURE.md).**
+
+**هاذا توثيق النسخة الأولى. التغطية الحالية في الخريطة وملف وضعية التغطية.**
 
 [Accueil](../README.md) · [Programme FR](PROGRAMME_FR.md) · [البرنامج بالتونسي](PROGRAMME_TN.md)
 

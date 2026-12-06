@@ -1,0 +1,3 @@
+couche,debut_m,fin_m,masse_volumique_terre_fine_t_m3,fraction_cailloux,pH_eau,ECe_dS_m,C_organique_g_kg,calcaire_total_pct,P_Olsen_mg_kg,K_echangeable_cmolc_kg,NO3_N_mg_kg
+A,0,0.3,1.35,0.10,8.1,1.8,7.0,18,12,0.40,8
+B,0.3,0.6,1.40,0.10,8.2,2.2,4.0,20,8,0.32,4

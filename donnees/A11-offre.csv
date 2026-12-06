@@ -1,0 +1,11 @@
+poste,nature,montant_DT
+huile_1000L_a_14DT_L,cout,14000
+emballages_2000_a_2.4DT,cout,4800
+remplissage_controles,cout,1200
+cartons_palettes,cout,800
+analyses_documents,cout,700
+transport_interieur,cout,900
+prestations_export,cout,600
+transport_international_assurance,cout,1800
+facture_2000_a_15DT,recette,30000
+commission_4pct,commission,1200

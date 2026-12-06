@@ -34,3 +34,11 @@ Conserver une formation cohérente, vérifiable et utilisable en français et en
 Relire les deux langues, recalculer les exemples, vérifier les liens locaux et les sources principales. Décrire ce qui a été changé, pourquoi et comment cela a été vérifié. Distinguer une validation éditoriale d’une validation technique de terrain. La lecture du cours ne constitue pas une habilitation professionnelle.
 
 عاود الحساب، راجع الروابط والمصادر واللغتين، وفسّر شنوّة تبدّل وعلاش وكيفاش تثبّتّ منّو. مراجعة الكتابة موش نفس الشيء كي التثبّت في الأرض.
+
+## Référentiel et données de l’édition 2
+
+La [carte des compétences](programme/CARTE_SAVOIRS.md) provient de [expertise.json](programme/expertise.json). Modifier ce référentiel, puis exécuter `python scripts/generer_carte.py` ; les identifiants de compétence doivent rester stables et les champs personnels du suivi sont préservés. Un ajout de titre ou de lien ne suffit pas à promouvoir la couverture d’un sujet : appliquer les critères de [l’état de couverture](programme/ETAT_COUVERTURE.md).
+
+Pour un dossier appliqué : conserver ensemble les deux langues, la notice des données, les données brutes, les corrections documentées, le cas résolu et les critères de pratique. Un schéma original doit porter sa portée et ses limites ; une photographie doit avoir une provenance et un droit d’utilisation. Mettre à jour la bibliographie et le rapport de validation quand le contenu concerné change.
+
+خريطة المهارات تجي من JSON. حافظ على أرقام المهارات والخانات الشخصية، وعاود ولّد الخريطة بعد التعديل. العنوان وحدو ما يرفعش مستوى التغطية. أي ملف تطبيقي يلزم لغتين متناسقين، دليل معطيات، أصول محفوظة، تصحيحات مفسّرة وحالة محلولة ومعايير تطبيق.

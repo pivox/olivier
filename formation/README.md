@@ -48,3 +48,9 @@ Choisis une langue pour commencer. Chaque cours permet ensuite de passer à l’
 - [Carnet de terrain / كرّاس الأرض](../outils/CARNET_TERRAIN.md)
 - [Glossaire français–tounsi / قاموس](../references/GLOSSAIRE_FR_TN.md)
 - [Sources et méthode de vérification / المصادر وطريقة التثبّت](../references/SOURCES.md)
+
+## Poursuivre vers l’expertise / كمّل للتعمّق
+
+Après les fondations : [dossiers appliqués](../approfondissements/README.md), [encyclopédie](../encyclopedie/README.md), [carte des compétences](../programme/CARTE_SAVOIRS.md) et [portfolio](../outils/PORTFOLIO_EXPERT.md).
+
+بعد الأساس، اخدم الملفات التطبيقية والموسوعة وخريطة المهارات وملف الأدلة.

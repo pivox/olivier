@@ -1,0 +1,4 @@
+date,jour,fruits_restants_nombre_ha,masse_100_fruits_g,humidite_pct_MF,huile_pct_MS,recuperation_extraction_fraction,collecte_fraction,rejet_sanitaire_fraction_masse
+D1,0,3000000,300,60,42,0.82,0.96,0.01
+D2,7,2940000,280,55,44,0.86,0.96,0.02
+D3,14,2700000,260,50,44.5,0.87,0.96,0.08

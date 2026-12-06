@@ -2,6 +2,10 @@
 
 [Accueil](../README.md) · [Les cours](../formation/README.md)
 
+Les dossiers A01–A12 et E01–E06 possèdent des références propres, réunies dans la [bibliographie complémentaire](REFERENCES_COMPLEMENTAIRES.md). Cette liste structurante conserve son rôle de porte d’entrée.
+
+ملفات التعمّق والموسوعة عندها مراجع خاصة، مجمّعة في دليل المراجع الإضافية. القائمة الأساسية هاذي تبقى نقطة بداية.
+
 ## Comment lire les références / كيفاش تقرا المراجع
 
 Chaque module utilise ses propres repères `[S1]`, `[S2]`, etc. Ils renvoient à la liste placée à la fin de ce module. Un numéro identique dans deux modules ne désigne pas nécessairement le même document. Les exemples, cas, exercices et grilles ont été rédigés pour cette formation ; ils ne sont pas des données d’essais réels.

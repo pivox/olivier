@@ -1,0 +1,10 @@
+poste,nature,montant_DT
+transport_grignon,cout_operation,540
+broyat,cout_operation,450
+compost_recycle,cout_operation,150
+main_oeuvre,cout_operation,900
+engins_energie,cout_operation,450
+analyses,cout_operation,350
+site_manutention,cout_operation,250
+quote_part_charges_fixes,cout_fixe,600
+vente_28t_a_150DT_t,recette,4200

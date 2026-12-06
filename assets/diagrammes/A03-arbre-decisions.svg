@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="t d">
+<title id="t">A03 — Arbre fictif annoté avant intervention</title><desc id="d">A branche productive, B axe haut avec relais, C branche croisée, D1 pousse de remplacement, D2 pousse concurrente, E extrémité sèche, F branche basse. Les choix sont détaillés dans le dossier, aucune silhouette universelle n'est prescrite.</desc>
+<rect width="1000" height="760" fill="#fafaf7"/>
+<g font-family="Arial, sans-serif" fill="#243b31">
+<text x="35" y="40" font-size="24" font-weight="bold">A03 · Décider avant de couper / القرار قبل القصّ</text>
+<text x="35" y="71" font-size="16">Architecture entièrement schématique. Les lettres renvoient au tableau du cours.</text>
+<ellipse cx="435" cy="330" rx="330" ry="210" fill="#e9eedf"/>
+<path d="M430 640V370 M430 435L310 360L190 300L90 300 M430 400L550 300L680 160 M550 300L700 300 M430 520L600 520" fill="none" stroke="#6c5134" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 360L620 270" stroke="#b4a58c" stroke-width="14" fill="none"/>
+<path d="M430 370L400 210" stroke="#427b4c" stroke-width="10"/>
+<path d="M430 400L470 205" stroke="#9f9e89" stroke-width="8"/>
+<path d="M190 300L155 230" stroke="#8a8982" stroke-width="9"/>
+<path d="M335 334L345 363 M551 269L579 295 M426 374L447 379" stroke="#bd4840" stroke-width="5"/>
+<g fill="#d5dfbf"><ellipse cx="170" cy="313" rx="60" ry="20"/><ellipse cx="120" cy="280" rx="55" ry="18"/><ellipse cx="680" cy="313" rx="55" ry="18"/></g>
+<g font-size="24" font-weight="bold">
+<text x="110" y="350">A</text><text x="700" y="163">B</text><text x="635" y="268">C</text><text x="348" y="202" fill="#427b4c">D1</text><text x="480" y="203">D2</text><text x="128" y="224">E</text><text x="620" y="527">F</text>
+</g>
+<text x="38" y="660" font-size="17">A : production · B : relais existant · C : frottement confirmé dans le cas</text>
+<text x="38" y="690" font-size="17">D1 : renouvellement · D2 : concurrence · E : diagnostic · F : passage à vérifier</text>
+<text x="38" y="724" font-size="15">Traits rouges : interventions envisagées B, C, D2 ; elles restent à valider sur l'arbre réel.</text>
+</g></svg>
