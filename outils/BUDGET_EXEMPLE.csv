@@ -1,0 +1,12 @@
+﻿categorie,poste_fr_tn,quantite,unite,prix_unitaire_dt_fictif,montant_dt_fictif,nature
+recette,Vente huile / بيع الزيت,1440,kg huile,14,20160,encaissement
+charge,Nutrition / التغذية,1,forfait fictif,900,900,decaissement
+charge,Eau et energie / الماء والطاقة,1,forfait fictif,1200,1200,decaissement
+charge,Taille / التقليم,1,forfait fictif,800,800,decaissement
+charge,Recolte / الجني,8000,kg olives,0.6,4800,decaissement
+charge,Trituration / العصر,8000,kg olives,0.2,1600,decaissement
+charge,Transport / النقل,1,forfait fictif,300,300,decaissement
+charge,Analyses / التحاليل,1,forfait fictif,300,300,decaissement
+charge,Autres travaux payes / خدمة اخرى خالصة,1,forfait fictif,500,500,decaissement
+charge,Amortissement / الاستهلاك المحاسبي,1,forfait fictif,700,700,non_decaissable
+charge,Travail familial valorise / قيمة الخدمة العائلية,1,forfait fictif,700,700,cout_opportunite
