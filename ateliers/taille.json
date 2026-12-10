@@ -1,0 +1,738 @@
+{
+  "version": 1,
+  "edition": "2026-12-10",
+  "lessons": [
+    {
+      "id": "lire",
+      "title": {
+        "fr": "Lire un arbre avant de décider",
+        "tn": "نقراو الشجرة قبل القرار"
+      },
+      "paragraphs": [
+        {
+          "fr": "Commence par le système entier : âge et origine du plant, cultivar connu ou incertain, eau disponible, production précédente, mode de récolte et accès. Une même branche peut être utile dans un verger récolté à la main et incompatible avec une machine donnée. Écris l’objectif de l’intervention avant de nommer une coupe.",
+          "tn": "ابدا بالنظام الكل: عمر الشجرة وأصل الشتلة، الصنف معلوم ولا موش متأكّد، الماء المتوفّر، صابة العام اللي فات، طريقة الجني والممرّات. نفس الغصن ينجم يفيد في جني يدوي ويعطّل آلة معيّنة. اكتب هدف التدخّل قبل ما تختار القصّة."
+        },
+        {
+          "fr": "Passe de la silhouette aux détails. Repère les charpentières, les rameaux récents, les zones chargées et les parties dégarnies. Observe depuis deux côtés ; une photographie de face cache des insertions. Une pousse verticale n’est pas automatiquement inutile : sa position peut en faire un relais. Ne confonds pas le collet de la plante, au niveau du sol, avec le collet d’une branche.",
+          "tn": "امشي من الشكل العام للتفاصيل. عيّن الفروع الرئيسية، الأغصان الحديثة، البلايص اللي حملت والبلايص الفارغة. شوف من جهتين؛ تصويرة من قدّام تخبّي اتصالات. الغصن العمودي موش بالضرورة زايد: موقعه ينجم يخليه بديل. ما تخلطش بين طوق الشجرة عند التراب وطوق الغصن في اتصاله."
+        },
+        {
+          "fr": "Dans ton carnet, sépare trois colonnes. Observation : deux branches se touchent. Hypothèse : le mouvement crée une blessure. Vérification : inspecter les écorces et confirmer le frottement. Sans contact réel, un croisement apparent sur une image ne suffit pas à justifier une suppression.",
+          "tn": "في الكراس فرّق ثلاثة أعمدة. ملاحظة: زوز أغصان يتلامسو. فرضية: الحركة تعمل جرح. تثبّت: شوف القشرة وأكّد الاحتكاك. تقاطع ظاهر في تصويرة وحدها ما يكفيش باش تنحّي غصن."
+        }
+      ],
+      "task": {
+        "fr": "Choisis un arbre et rédige un objectif, trois observations et deux informations manquantes, sans effectuer de coupe.",
+        "tn": "اختار شجرة واكتب هدف، ثلاثة ملاحظات وزوز معطيات ناقصة، من غير قصّ."
+      },
+      "sources": [
+        "A03"
+      ]
+    },
+    {
+      "id": "coupe",
+      "title": {
+        "fr": "Choisir l’intention de coupe",
+        "tn": "نختارو نوع القصّة"
+      },
+      "paragraphs": [
+        {
+          "fr": "La suppression enlève un axe à son insertion. La réduction conserve un relais latéral existant. Le raccourcissement retire une portion sans forcément laisser un relais développé. Ces intentions ne sont pas interchangeables : nommer la partie conservée aide à prévoir la suite. Les trois panneaux du schéma A03 montrent ces différences ; ils ne donnent pas un angle universel.",
+          "tn": "التنحية تزيل الغصن من اتصاله. التخفيض يخلي فرع جانبي موجود باش يعوّضه. التقصير ينحّي جزء، موش بالضرورة يخلّي بديل متكوّن. هاذم موش نفس العملية: سمّي الجزء اللي باش يبقى باش تفهم النتيجة. رسم A03 يفرّق بينهم، موش يعطي زاوية صالحة ديما."
+        },
+        {
+          "fr": "Pour une suppression, identifie la zone d’insertion à préserver : couper à ras du support peut la léser, alors qu’un long chicot laisse du bois au-delà de cette zone. Pour une réduction, vérifie le relais et la ride d’écorce. Une jonction mal visible demande une observation rapprochée, pas une estimation à distance.",
+          "tn": "في التنحية عيّن منطقة الاتصال اللي يلزمها تبقى: القصّ لاصق برشة في الحامل يجرحها، وخلّيان قطعة طويلة يخلّي خشب زايد. في التخفيض ثبّت من الفرع البديل وطيّة القشرة. اتصال موش واضح يستحق تشوفه من قريب، موش تخمّن من بعيد."
+        },
+        {
+          "fr": "Le schéma est un exercice de lecture. Sur une branche réelle, le poids, les tensions et la trajectoire changent le geste. L’allègement préalable d’une branche lourde vise à éviter l’arrachement d’écorce ; l’atelier ne te demande pas d’exécuter cette opération. Commence par montrer le tissu à conserver sur une petite branche accessible, avec une personne compétente.",
+          "tn": "الرسم تمرين فهم. في غصن حقيقي الوزن والشدّ ومسار السقوط يبدّلو الخدمة. تخفيف الغصن الثقيل قبل القصّة الأخيرة هدفه يمنع تقشير القشرة؛ الورشة ما تطلبش منك تنفّذ هالعملية. ابدا بعيّن الأنسجة اللي يلزم تبقى في غصن صغير تنجّم توصله، مع شخص متمكّن."
+        }
+      ],
+      "task": {
+        "fr": "Décris une suppression et une réduction en indiquant, pour chacune, ce qui part et ce qui reste.",
+        "tn": "فسّر تنحية وتخفيض: في كل حالة شنوّة يتنحّى وشنوّة يبقى."
+      },
+      "sources": [
+        "A03",
+        "UC",
+        "UMN"
+      ]
+    },
+    {
+      "id": "equilibre",
+      "title": {
+        "fr": "Éclairer sans épuiser",
+        "tn": "نزيدو الضوء من غير إنهاك"
+      },
+      "paragraphs": [
+        {
+          "fr": "Une coupe enlève aussi des feuilles et des bourgeons. L’objectif n’est pas de maximiser le vide dans la couronne : il faut articuler lumière, surface assimilatrice et renouvellement. Après chaque intervention importante, reviens à l’arbre entier. Le programme préparé peut être réduit si le conflit a déjà disparu.",
+          "tn": "القصّة تنحّي زادة ورق وبراعم. الهدف موش نفرّغو التاج لأقصى حدّ: يلزم نوازنو بين الضوء، الورق اللي يخدم والتجديد. بعد كل تدخّل مهم ارجع شوف الشجرة الكل. تنجم تنقص البرنامج إذا المشكل تحلّ."
+        },
+        {
+          "fr": "Une repousse abondante après un raccourcissement ne prouve pas une hausse de récolte. L’arbre peut reconstruire ce qui a été retiré. Il faut suivre la position et la qualité des nouveaux axes, leur rôle futur et la récolte. Les principes généraux UC IPM rappellent aussi qu’une taille excessive peut accroître blessures et exposition au soleil.",
+          "tn": "نموّ قوي بعد التقصير ما يثبتش زيادة الصابة. الشجرة تنجم تعاود تبني اللي تنحّى. تابع موقع وجودة الأغصان الجديدة، دورها الجاي والصابة. مبادئ UC IPM تذكّر زادة اللي التقليم الزايد ينجم يكثّر الجروح والتعرّض للشمس."
+        },
+        {
+          "fr": "Dans un cas de verger pluvial après une saison sèche, une faible croissance impose de vérifier l’eau et l’état des racines avant d’attribuer toute baisse à l’architecture. Le cultivar et la région ne suffisent pas à fixer une intensité. La fenêtre de travail combine stade, récolte, risque climatique et état sanitaire ; les mois d’un guide étranger ne deviennent pas un calendrier tunisien.",
+          "tn": "في مثال غابة بعلية بعد موسم جاف، النموّ الضعيف يفرض نتثبتو من الماء والعروق قبل ما نربطو النقص الكل بشكل الشجرة. الصنف والجهة وحدهم ما يحدّدوش شدّة التقليم. وقت الخدمة يجمع المرحلة والجني والخطر المناخي والصحة؛ شهور كتاب أجنبي ما تولّيش رزنامة تونسية."
+        }
+      ],
+      "task": {
+        "fr": "Explique pourquoi « beaucoup de nouvelles pousses » et « plus d’olives sur plusieurs campagnes » sont deux observations différentes.",
+        "tn": "فسّر علاش «برشة نموّ جديد» و«زيتون أكثر على عدّة مواسم» زوز ملاحظات مختلفين."
+      },
+      "sources": [
+        "A03",
+        "IPM",
+        "COI"
+      ]
+    },
+    {
+      "id": "trajectoire",
+      "title": {
+        "fr": "Former, entretenir ou rénover",
+        "tn": "تكوين، صيانة ولا تجديد"
+      },
+      "paragraphs": [
+        {
+          "fr": "Sur un jeune arbre, définis la fonction future et préserve l’installation. Une branche temporaire basse n’est pas à supprimer seulement parce qu’elle sera un jour dans un passage. Vérifie d’abord la reprise et hiérarchise les axes. Sur un adulte, cherche les conflits observés, le renouvellement et l’accès à la récolte ; la symétrie seule n’est pas un critère de réussite.",
+          "tn": "في الشجرة الصغيرة حدّد الوظيفة الجاية وحافظ على التأسيس. غصن مؤقّت واطي ما يتنحّاش خاطر يمكن نهار آخر يجي في ممرّ. ثبّت من الانطلاق ورتّب الفروع. في الكبيرة لوّج على التعارضات الموجودة والتجديد وسهولة الجني؛ التناظر وحده موش معيار نجاح."
+        },
+        {
+          "fr": "La rénovation engage une trajectoire : perte possible au début, reconstruction puis production à mesurer. Le résumé du travail de Ben Rouina et collègues concerne des vieux vergers de Chaâl, à Sfax. Il documente une situation précise. Il ne donne ni garantie de rendement pour Mahdia ni protocole suffisant pour copier l’intervention ; les modalités complètes restent à consulter.",
+          "tn": "التجديد مسار: ينجم ينقص الإنتاج في الأول، وبعد إعادة بناء وإنتاج يلزم نقيسوه. ملخّص بحث بن روينة وزملائه يخص غابات قديمة في الشعّال بصفاقس. يوثّق وضعية معيّنة، موش ضمان مردود للمهدية ولا بروتوكول كامل باش نقلّدوه؛ تفاصيل الطريقة يلزمها مراجعة."
+        },
+        {
+          "fr": "Le dossier A03 propose un essai pédagogique par paires d’arbres comparables. Avant de généraliser, documente état initial, intervention, temps de travail, reprises et récoltes. Compare aussi un témoin suivi. Plusieurs années sur le même arbre ne remplacent pas plusieurs arbres indépendants.",
+          "tn": "ملف A03 يقترح تجربة تعليمية بأزواج أشجار متشابهة. قبل التعميم وثّق الحالة الأولى، التدخّل، وقت الخدمة، النموّ والصابات. قارن زادة بشاهد متابع. عدّة سنين على نفس الشجرة ما تعوّضش عدّة أشجار مستقلّة."
+        }
+      ],
+      "task": {
+        "fr": "Pour un projet de rénovation, écris ce que tu mesurerais avant intervention et lors des récoltes suivantes.",
+        "tn": "في مشروع تجديد اكتب شنوّة تقيس قبل التدخّل وفي الصابات اللي بعده."
+      },
+      "sources": [
+        "A03",
+        "TN"
+      ]
+    },
+    {
+      "id": "mesurer",
+      "title": {
+        "fr": "Chiffrer et vérifier sa conclusion",
+        "tn": "نحسبو ونتثبتو من الاستنتاج"
+      },
+      "paragraphs": [
+        {
+          "fr": "Exemple nouveau et fictif : un renouvellement apporte 16 kg d’olives supplémentaires sur la période étudiée, pour 20 minutes de travail en plus. Avec une valeur contributive de 1,10 DT/kg et un travail à 24 DT/h, le gain différentiel est 16 × 1,10 − 20 × 24/60 = 9,60 DT/arbre. Ce sont des hypothèses d’exercice, pas des prix actuels.",
+          "tn": "مثال جديد وافتراضي: التجديد عطى 16 كغ زيتون زيادة في الفترة المدروسة، مقابل 20 دقيقة خدمة زيادة. بقيمة مساهمة 1,10 د/كغ وخدمة بـ24 د/ساعة، الفرق هو 16 × 1,10 − 20 × 24/60 = 9,60 د للشجرة. هاذم فرضيات تمرين، موش أسعار اليوم."
+        },
+        {
+          "fr": "La valeur contributive utilisée ici a déjà retranché les autres coûts variables supposés comparables. Le résultat ne décrit pas le bénéfice total du verger. Il faut compléter le périmètre si équipement, qualité, récolte ou risque diffèrent. Écris toujours l’unité et la période : kg par arbre et par campagne n’est pas kg cumulés sur trois campagnes.",
+          "tn": "القيمة المستعملة هنا نحّينا منها المصاريف المتغيّرة الأخرى المفروض متشابهة. النتيجة موش ربح الغابة الكل. كمّل الحساب إذا الآلات ولا الجودة ولا الجني ولا الخطر مختلفين. اكتب الوحدة والفترة: كغ للشجرة في موسم موش كغ مجموع ثلاثة مواسم."
+        },
+        {
+          "fr": "Pour la lumière, compare une mesure sous couvert à une mesure extérieure appariée. 180 unités sous couvert et 900 dehors donnent 20 %. Une autre date à 200 et 1 000 donne aussi 20 % : le chiffre brut a augmenté, pas la proportion. Garde des points, une hauteur et une méthode identiques ; un ratio isolé ne démontre pas un effet sur la récolte.",
+          "tn": "للضوء قارن قياس تحت التاج بقياس خارجي في نفس الظروف. 180 وحدة تحت و900 برا يعطيو 20%. نهار آخر 200 و1000 يعطيو زادة 20%: الرقم الخام زاد، النسبة لا. حافظ على نفس النقاط والعلوّ والطريقة؛ نسبة وحدها ما تثبتش تأثير على الصابة."
+        }
+      ],
+      "task": {
+        "fr": "Refais les deux calculs sans lire le résultat puis cite un coût et un facteur de confusion non couverts.",
+        "tn": "عاود الحسابين من غير ما تشوف النتيجة وسمّي مصروف وعامل تشويش موش داخلين في الحساب."
+      },
+      "sources": [
+        "A03"
+      ]
+    },
+    {
+      "id": "terrain",
+      "title": {
+        "fr": "Passer du dossier à la preuve",
+        "tn": "من الملف للدليل الميداني"
+      },
+      "paragraphs": [
+        {
+          "fr": "Prépare une observation sur un arbre autorisé. Note la date, un identifiant stable, les faits visibles, l’objectif, les inconnues et la décision proposée. Les photographies doivent montrer l’arbre entier puis l’insertion utile, avec un repère de position. Une photo « après » sans état initial ni méthode n’établit pas l’efficacité.",
+          "tn": "حضّر ملاحظة على شجرة مأذون فيها. اكتب التاريخ، معرّف ثابت، الوقائع الظاهرة، الهدف، المعطيات الناقصة والقرار المقترح. التصاور توري الشجرة الكل وبعد الاتصال المعني، مع مرجع للمكان. تصويرة «بعد» من غير حالة أولى وطريقة ما تثبتش الفاعلية."
+        },
+        {
+          "fr": "La fiche intégrée enregistre une observation, un plan ou un retour après intervention encadrée. Elle ne te déclare jamais automatiquement compétent. Ajoute la référence de tes photos, les remarques de l’encadrant et la prochaine observation prévue. Les photos ne sont pas téléversées : conserve-les dans ton propre dossier et cite leurs noms.",
+          "tn": "البطاقة تحفظ ملاحظة ولا خطة ولا رجوع بعد تدخّل مؤطّر. ما تعتبركش متمكّن آليّا. زيد مراجع تصاورك، ملاحظات المؤطّر وموعد التثبّت الجاي. التصاور ما تتبعثش: خلّيهم في ملفك واكتب أساميهم."
+        },
+        {
+          "fr": "Lors d’un geste accompagné, la grille A03 examine lecture, objectif, relais, anticipation, protection des tissus, outil, réévaluation et traçabilité. L’accord sur une petite coupe ne vaut pas accord sur une grosse branche. Un problème de hauteur, d’instabilité ou de trajectoire demande une organisation adaptée avant toute intervention.",
+          "tn": "وقت التطبيق المؤطّر، شبكة A03 تراجع قراءة الشجرة، الهدف، البديل، توقّع النتيجة، حماية الأنسجة، الأداة، إعادة التقييم والتوثيق. الموافقة على قصّة صغيرة موش موافقة على فرع كبير. مشكل علوّ ولا عدم استقرار ولا مسار سقوط يستحق تنظيم مناسب قبل التدخّل."
+        }
+      ],
+      "task": {
+        "fr": "Remplis une première fiche d’observation. Décris ce qui permettrait ensuite à une personne compétente de discuter ton plan.",
+        "tn": "عمّر أول بطاقة ملاحظة. فسّر شنوّة يلزم باش شخص متمكّن ينجم يناقش خطّتك."
+      },
+      "sources": [
+        "A03",
+        "IOBC"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1",
+      "title": {
+        "fr": "Un gourmand à garder ?",
+        "tn": "غصن عمودي نخلّيوه؟"
+      },
+      "prompt": {
+        "fr": "D1 pousse dans une zone où une vieille branche sera renouvelée. Son insertion est saine et sa position compatible avec le projet. Quel choix est le mieux étayé ?",
+        "tn": "D1 طالع في بلاصة باش يتجدّد فيها غصن قديم. اتصاله سليم وموقعه مناسب للمشروع. شنوّة القرار الأقوى؟"
+      },
+      "options": [
+        {
+          "fr": "Supprimer, car toute pousse verticale est inutile.",
+          "tn": "ننحّيوه خاطر كل غصن عمودي زايد."
+        },
+        {
+          "fr": "Conserver comme candidat et suivre son développement.",
+          "tn": "نخلّيوه كبديل محتمل ونتابعو نموّه."
+        },
+        {
+          "fr": "Le raccourcir automatiquement de moitié.",
+          "tn": "نقصّروه آليّا للنصف."
+        }
+      ],
+      "correct": 1,
+      "feedback": {
+        "fr": "La fonction et la position comptent davantage que la verticalité. Le conserver prépare un relais possible, sans garantir qu’il conviendra définitivement. Le raccourcir de moitié n’est justifié par aucune donnée du cas.",
+        "tn": "الدور والموقع أهم من الاتجاه العمودي. نخليوه كبديل ممكن، موش ضمان باش يصلح نهائيّا. ما عنا حتى معطى يبرّر تقصيره للنصف."
+      },
+      "lesson": "lire",
+      "stage": "practice",
+      "kind": "choice",
+      "image": "tree"
+    },
+    {
+      "id": "b",
+      "title": {
+        "fr": "Réduire un axe",
+        "tn": "نخفّضو غصن"
+      },
+      "prompt": {
+        "fr": "B dépasse le volume recherché. Le cas fournit un relais latéral sain, suffisamment développé et bien orienté. L’objectif est de réduire B en conservant ce relais.",
+        "tn": "B خارج الحجم المطلوب. الحالة تعطينا فرع جانبي سليم، متكوّن وموجّه مليح. الهدف تخفيض B مع المحافظة على البديل."
+      },
+      "options": [
+        {
+          "fr": "Réduire vers le relais après examen de la jonction.",
+          "tn": "نخفّضو للبديل بعد ما نفحصو الاتصال."
+        },
+        {
+          "fr": "Supprimer tout l’axe porteur.",
+          "tn": "ننحّيو الحامل الكل."
+        },
+        {
+          "fr": "Couper au milieu sans tenir compte du relais.",
+          "tn": "نقصّو في الوسط من غير اعتبار البديل."
+        }
+      ],
+      "correct": 0,
+      "feedback": {
+        "fr": "La réduction conserve le relais identifié. La suppression enlèverait davantage de structure que demandé ; une coupe arbitraire ignore la continuité recherchée. Sur arbre réel, il faut vérifier l’insertion, pas copier un trait du schéma.",
+        "tn": "التخفيض يخلي البديل المحدّد. التنحية تزيل هيكل أكثر من المطلوب، والقصّة العشوائية تتجاهل الاستمرارية. في الشجرة الحقيقية نتثبتو من الاتصال، ما نقلّدوش خطّ الرسم."
+      },
+      "lesson": "coupe",
+      "stage": "practice",
+      "kind": "choice",
+      "image": "tree"
+    },
+    {
+      "id": "c",
+      "title": {
+        "fr": "Un croisement suffit-il ?",
+        "tn": "التقاطع وحده يكفي؟"
+      },
+      "prompt": {
+        "fr": "Deux branches semblent se croiser sur une photographie. Ni contact, ni blessure ne sont confirmés. Quelle est la prochaine étape ?",
+        "tn": "زوز أغصان يظهروا يتقاطعوا في تصويرة. لا تماسّ لا جرح مؤكّدين. شنوّة الخطوة الجاية؟"
+      },
+      "options": [
+        {
+          "fr": "Retirer les deux pour ouvrir le centre.",
+          "tn": "ننحّيو الزوز باش نفتحوا الوسط."
+        },
+        {
+          "fr": "Retirer la plus grosse, sans autre examen.",
+          "tn": "ننحّيو الأكبر من غير فحص آخر."
+        },
+        {
+          "fr": "Observer un autre angle et vérifier un éventuel frottement.",
+          "tn": "نشوفو من زاوية أخرى ونتثبتو من الاحتكاك."
+        }
+      ],
+      "correct": 2,
+      "feedback": {
+        "fr": "Un croisement dans une projection n’est pas un contact réel. Le scénario du schéma A03 confirme le frottement de C ; ce nouveau cas ne le confirme pas. Une différence de donnée change la décision.",
+        "tn": "تقاطع في تصويرة موش بالضرورة تماسّ حقيقي. حالة C في رسم A03 تؤكّد الاحتكاك؛ الحالة الجديدة لا. تبديل المعطى يبدّل القرار."
+      },
+      "lesson": "lire",
+      "stage": "practice",
+      "kind": "choice",
+      "image": null
+    },
+    {
+      "id": "e",
+      "title": {
+        "fr": "Extrémité sèche",
+        "tn": "طرف يابس"
+      },
+      "prompt": {
+        "fr": "Une extrémité est sèche, mais la cause et l’étendue ne sont pas établies. L’arbre est accessible pour observation.",
+        "tn": "طرف غصن يابس، أما السبب والامتداد موش معروفين. تنجم توصل للشجرة باش تلاحظ."
+      },
+      "options": [
+        {
+          "fr": "Examiner la limite des symptômes et l’historique avant de fixer l’intervention.",
+          "tn": "نفحصو حدود الأعراض والتاريخ قبل تحديد التدخّل."
+        },
+        {
+          "fr": "Rabattre toute la charpentière immédiatement.",
+          "tn": "نقصّو الفرع الرئيسي الكل توّا."
+        },
+        {
+          "fr": "Conclure à un manque d’engrais.",
+          "tn": "نستنتجو نقص سماد."
+        }
+      ],
+      "correct": 0,
+      "feedback": {
+        "fr": "Le symptôme impose un diagnostic différentiel. Ni le rabattage ni la fertilisation ne sont établis par cette seule observation. Repère casse, évolution et extension ; demande une confirmation adaptée si une cause sanitaire est suspectée.",
+        "tn": "العَرَض يستحق تشخيص تفريقي. لا القصّ القوي لا التسميد ثابتين بملاحظة وحدها. شوف الكسر والتطوّر والامتداد، واطلب تثبّت مناسب إذا شكّيت في سبب صحي."
+      },
+      "lesson": "lire",
+      "stage": "practice",
+      "kind": "choice",
+      "image": null
+    },
+    {
+      "id": "photo",
+      "title": {
+        "fr": "Que prouve la photographie ?",
+        "tn": "التصويرة شنوّة تثبت؟"
+      },
+      "prompt": {
+        "fr": "La photographie italienne montre une personne avec un sécateur, du feuillage et des branches au sol. Peut-on certifier la qualité agronomique de cette taille ?",
+        "tn": "التصويرة الإيطالية تورّي شخص بمقصّ، ورق وأغصان على الأرض. ننجّمو نأكّدو الجودة الفلاحية للتقليم؟"
+      },
+      "options": [
+        {
+          "fr": "Oui, parce que les outils sont visibles.",
+          "tn": "إي خاطر الأدوات ظاهرة."
+        },
+        {
+          "fr": "Non : il manque notamment l’état initial, les jonctions et le suivi.",
+          "tn": "لا: ناقصة الحالة الأولى، تفاصيل الاتصالات والمتابعة."
+        },
+        {
+          "fr": "Oui, parce que la date figure dans la source.",
+          "tn": "إي خاطر التاريخ موجود في المصدر."
+        }
+      ],
+      "correct": 1,
+      "feedback": {
+        "fr": "L’image documente une scène, pas ses résultats. Outil et date ne prouvent ni le choix des axes, ni l’intégrité des insertions, ni la récolte ultérieure. La photo ne doit pas servir de modèle de geste à reproduire.",
+        "tn": "الصورة توثّق مشهد، موش نتائجه. الأداة والتاريخ ما يثبتوش اختيار الأغصان ولا سلامة الاتصالات ولا الصابة الجاية. ما نستعملوهاش كنموذج حركة نقلّدوه."
+      },
+      "lesson": "terrain",
+      "stage": "practice",
+      "kind": "choice",
+      "image": "photo"
+    },
+    {
+      "id": "light",
+      "title": {
+        "fr": "Comparer la lumière",
+        "tn": "نقارنو الضوء"
+      },
+      "prompt": {
+        "fr": "Avant : 150 sous couvert et 750 à l’extérieur. Après : 220 sous couvert et 1 100 à l’extérieur, avec le même protocole. Que montrent les ratios ?",
+        "tn": "قبل: 150 تحت التاج و750 برا. بعد: 220 تحت و1100 برا، بنفس الطريقة. النسب شنوّة تورّي؟"
+      },
+      "options": [
+        {
+          "fr": "Un passage de 20 % à 22 %.",
+          "tn": "من 20% لـ22%."
+        },
+        {
+          "fr": "Une hausse de 70 points de pourcentage.",
+          "tn": "زيادة بـ70 نقطة مئوية."
+        },
+        {
+          "fr": "20 % dans les deux cas ; pas de hausse du ratio sur ces mesures.",
+          "tn": "20% في الحالتين؛ ما فماش زيادة في النسبة في القياسات هاذي."
+        }
+      ],
+      "correct": 2,
+      "feedback": {
+        "fr": "150/750 = 0,20 ; 220/1 100 = 0,20. Comparer les valeurs brutes aurait confondu éclairement extérieur et proportion transmise. Ces points seuls ne décrivent pas toute la couronne.",
+        "tn": "150/750 = 0,20 و220/1100 = 0,20. مقارنة الأرقام الخام تخلط ضوء الخارج بنسبة الضوء الداخل. النقاط هاذي وحدها ما توصفش التاج الكل."
+      },
+      "lesson": "mesurer",
+      "stage": "practice",
+      "kind": "choice",
+      "image": null
+    },
+    {
+      "id": "budget",
+      "title": {
+        "fr": "Le gain différentiel",
+        "tn": "الربح التفاضلي"
+      },
+      "prompt": {
+        "fr": "Cas fictif : +18 kg d’olives, 25 minutes de travail supplémentaires, valeur contributive 1,20 DT/kg, travail 30 DT/h. Calcule le gain différentiel en DT/arbre, à deux décimales.",
+        "tn": "حالة افتراضية: 18 كغ زيتون زيادة، 25 دقيقة خدمة زيادة، قيمة مساهمة 1,20 د/كغ وخدمة 30 د/ساعة. احسب الربح التفاضلي بالدينار للشجرة، برقمين بعد الفاصلة."
+      },
+      "kind": "number",
+      "expected": 9.1,
+      "tolerance": 0.011,
+      "unit": "DT",
+      "feedback": {
+        "fr": "18 × 1,20 = 21,60 DT ; 25 × 30/60 = 12,50 DT ; différence = 9,10 DT/arbre. C’est le gain du changement sous ces hypothèses, pas le bénéfice total de l’exploitation.",
+        "tn": "18 × 1,20 = 21,60 د؛ 25 × 30/60 = 12,50 د؛ الفرق = 9,10 د للشجرة. هذا ربح التغيير بهالفرضيات، موش ربح المستغلة الكل."
+      },
+      "lesson": "mesurer",
+      "stage": "practice"
+    },
+    {
+      "id": "trial",
+      "title": {
+        "fr": "Une rénovation spectaculaire",
+        "tn": "تجديد نتيجته باهرة"
+      },
+      "prompt": {
+        "fr": "Un arbre rénové produit davantage l’année suivante. Il n’y a ni témoin ni historique suffisant. Peut-on attribuer tout le gain à la taille ?",
+        "tn": "شجرة تجدّدت أنتجت أكثر العام اللي بعده. ما فماش شاهد ولا تاريخ كافي. ننجّمو ننسبو الربح الكل للتقليم؟"
+      },
+      "options": [
+        {
+          "fr": "Oui, la succession dans le temps prouve la cause.",
+          "tn": "إي التعاقب في الوقت يثبت السبب."
+        },
+        {
+          "fr": "Oui, si l’arbre paraît plus beau.",
+          "tn": "إي إذا الشجرة شكلها أحسن."
+        },
+        {
+          "fr": "Non ; documenter alternance, climat, autres interventions et comparaisons.",
+          "tn": "لا؛ نوثّقو المعاومة والمناخ والتدخّلات الأخرى والمقارنات."
+        }
+      ],
+      "correct": 2,
+      "feedback": {
+        "fr": "Un avant/après isolé ne sépare pas les causes possibles. Le dossier A03 propose des arbres comparables et un suivi pluriannuel. Il faut aussi décrire les différences d’eau, nutrition et récolte entre modalités.",
+        "tn": "قبل/بعد وحده ما يفرّقش الأسباب. A03 يقترح أشجار متشابهة ومتابعة لعدّة مواسم. يلزم زادة نوثّقو الفوارق في الماء والتغذية والجني."
+      },
+      "lesson": "trajectoire",
+      "stage": "practice",
+      "kind": "choice",
+      "image": null
+    },
+    {
+      "id": "transfer-young",
+      "title": {
+        "fr": "Jeune arbre, futur passage",
+        "tn": "شجرة صغيرة وممرّ مستقبلي"
+      },
+      "prompt": {
+        "fr": "Le jeune plant reprend lentement. Ses branches basses ne gênent aucune opération actuelle ; un passage mécanique est envisagé plus tard.",
+        "tn": "الشتلة الصغيرة انطلاقتها بطيئة. الأغصان الواطية ما تعطّل حتى عملية توّا؛ فمّا احتمال مرور آلة لاحقًا."
+      },
+      "options": [
+        {
+          "fr": "Enlever immédiatement toutes les branches basses.",
+          "tn": "ننحّيو توّا الأغصان الواطية الكل."
+        },
+        {
+          "fr": "Vérifier la reprise et préparer une évolution progressive de l’architecture.",
+          "tn": "نتثبتو من الانطلاق ونحضّرو تغيير تدريجي للشكل."
+        },
+        {
+          "fr": "Choisir la hauteur du tronc uniquement d’après l’âge.",
+          "tn": "نختارو علوّ الجذع بالعمر فقط."
+        }
+      ],
+      "correct": 1,
+      "feedback": {
+        "fr": "Le dégagement futur se prépare en tenant compte de la vigueur et de la fonction actuelle des branches. Ni une suppression systématique ni l’âge seul ne répondent à la faible reprise.",
+        "tn": "تحضير الممرّ الجاي يراعي القوة والدور الحالي للأغصان. لا تنحية شاملة لا العمر وحده يعالجو الانطلاق الضعيف."
+      },
+      "lesson": "trajectoire",
+      "stage": "transfer",
+      "kind": "choice",
+      "image": null
+    },
+    {
+      "id": "transfer-water",
+      "title": {
+        "fr": "Chemlali après sécheresse",
+        "tn": "شملالي بعد الجفاف"
+      },
+      "prompt": {
+        "fr": "Cas fictif à Mahdia : faibles pousses sur toute une zone pluviale après une année sèche. Aucun frottement ni obstacle de récolte n’a été confirmé.",
+        "tn": "حالة افتراضية في المهدية: نموّ ضعيف في منطقة بعلية كاملة بعد عام جاف. لا احتكاك لا تعطيل جني مؤكّد."
+      },
+      "options": [
+        {
+          "fr": "Vérifier les contraintes hydriques et racinaires avant de proposer une taille corrective.",
+          "tn": "نتثبتو من الماء والعروق قبل اقتراح تقليم تصحيحي."
+        },
+        {
+          "fr": "Ouvrir fortement chaque couronne.",
+          "tn": "نفرّغو بقوّة تاج كل شجرة."
+        },
+        {
+          "fr": "Appliquer le pourcentage de coupe du verger voisin.",
+          "tn": "نطبّقو نسبة القصّ متاع الغابة المجاورة."
+        }
+      ],
+      "correct": 0,
+      "feedback": {
+        "fr": "La répartition du problème et l’historique orientent les vérifications. Le cas ne fournit aucun conflit architectural à corriger. Une intervention identique au voisin ignore ses ressources et son état.",
+        "tn": "توزيع المشكل والتاريخ يوجّهو التثبّت. الحالة ما تعطيناش تعارض هيكلي ثابت. تقليد الجار يتجاهل اختلاف الموارد والحالة."
+      },
+      "lesson": "equilibre",
+      "stage": "transfer",
+      "kind": "choice",
+      "image": null
+    },
+    {
+      "id": "transfer-safe",
+      "title": {
+        "fr": "Un axe hors d’atteinte",
+        "tn": "غصن ما تنجّمش توصله"
+      },
+      "prompt": {
+        "fr": "La seule branche ciblée est lourde et située au-dessus d’une zone de passage. Tu es seul, sans dispositif adapté.",
+        "tn": "الغصن المطلوب ثقيل وفوق ممرّ. إنت وحدك ومن غير تجهيز مناسب."
+      },
+      "options": [
+        {
+          "fr": "Commencer par une petite entaille pour tester.",
+          "tn": "نبداو بشقّ صغير للتجربة."
+        },
+        {
+          "fr": "Faire tenir la branche par un passant.",
+          "tn": "نطلبو من مارّ يشدّ الغصن."
+        },
+        {
+          "fr": "Suspendre le geste et organiser une intervention compétente.",
+          "tn": "نوقّفو القصّ وننظّمو تدخّل مختصّ."
+        }
+      ],
+      "correct": 2,
+      "feedback": {
+        "fr": "Une bonne justification agronomique ne rend pas le geste réalisable dans n’importe quelles conditions. La décision correcte ici est de différer le geste ; la fiche peut conserver l’observation et le besoin d’encadrement.",
+        "tn": "تبرير فلاحي صحيح ما يخليش الحركة ممكنة في أي ظروف. هنا القرار الصحيح تأجيل القصّ؛ البطاقة تحفظ الملاحظة والحاجة للتأطير."
+      },
+      "lesson": "terrain",
+      "stage": "transfer",
+      "kind": "choice",
+      "image": null
+    },
+    {
+      "id": "transfer-proof",
+      "title": {
+        "fr": "Déclarer une compétence",
+        "tn": "نثبتو مهارة"
+      },
+      "prompt": {
+        "fr": "Tu as réussi les questions et enregistré une fiche. Personne n’a observé ton geste ni la réponse de l’arbre. Quel niveau peux-tu honnêtement documenter ?",
+        "tn": "نجحت في الأسئلة وسجّلت بطاقة. حتى حدّ ما لاحظ حركتك ولا ردّ فعل الشجرة. شنوّة تنجم توثّق بأمانة؟"
+      },
+      "options": [
+        {
+          "fr": "La maîtrise pratique complète.",
+          "tn": "إتقان تطبيقي كامل."
+        },
+        {
+          "fr": "Des résultats sur dossier et une observation déclarée ; la pratique reste à évaluer.",
+          "tn": "نتائج على ملف وملاحظة مصرّح بيها؛ التطبيق مازال يستحق تقييم."
+        },
+        {
+          "fr": "Un rendement futur garanti.",
+          "tn": "مردود مضمون في المستقبل."
+        }
+      ],
+      "correct": 1,
+      "feedback": {
+        "fr": "La plateforme corrige les réponses fermées et numériques. Elle ne juge pas automatiquement la justification libre, les photographies ou le geste. L’encadrement et le suivi restent des preuves distinctes.",
+        "tn": "الموقع يصلّح الأجوبة الاختيارية والحسابية. ما يقيّمش آليّا التبرير الحرّ ولا التصاور ولا الحركة. التأطير والمتابعة أدلّة مستقلة."
+      },
+      "lesson": "terrain",
+      "stage": "transfer",
+      "kind": "choice",
+      "image": null
+    }
+  ],
+  "photos": [
+    {
+      "id": "secateur",
+      "file": "taille-secateur.jpg",
+      "author": "PROPOLI87",
+      "date": "2022-02-12",
+      "url": "https://commons.wikimedia.org/wiki/File:Potatura_olivi_con_forbici.jpg",
+      "title": {
+        "fr": "Une scène de taille en Italie",
+        "tn": "مشهد تقليم في إيطاليا"
+      },
+      "observation": {
+        "fr": "Une personne utilise un sécateur au milieu du feuillage ; des branches coupées sont visibles au sol.",
+        "tn": "شخص يستعمل مقصّ وسط الورق؛ أغصان مقصوصة ظاهرة على الأرض."
+      },
+      "limit": {
+        "fr": "La jonction précise de la coupe et l’état initial ne sont pas suffisamment documentés. Cette photo n’est pas un modèle de sécurité ou de qualité du geste.",
+        "tn": "الاتصال الدقيق للقصّة والحالة الأولى موش موثّقين كفاية. الصورة موش نموذج سلامة ولا جودة حركة."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Potatura_olivi_con_forbici.jpg/960px-Potatura_olivi_con_forbici.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": {
+        "fr": "Aucune retouche ; version de consultation Wikimedia pour les deux premières images.",
+        "tn": "من غير تعديل؛ نسخة عرض ويكيميديا لأول زوز تصاور."
+      }
+    },
+    {
+      "id": "tunisie",
+      "file": "taille-tunisie.jpg",
+      "author": "Benmahjoub mohamed",
+      "date": "2015-02-14",
+      "url": "https://commons.wikimedia.org/wiki/File:Apres_la_taille_des_oliviers.jpg",
+      "title": {
+        "fr": "Après la taille — Tunisie",
+        "tn": "بعد التقليم — تونس"
+      },
+      "observation": {
+        "fr": "Des personnes rassemblent des branches autour d’un tracteur et d’une remorque chargée. La source classe la photographie en Tunisie.",
+        "tn": "أشخاص يجمعو أغصان حول تراكتور ورمورك محمّلة. المصدر يصنّف الصورة في تونس."
+      },
+      "limit": {
+        "fr": "Le lieu précis, le cultivar, les décisions de coupe et leurs résultats ne sont pas établis. Comparer des photographies de sites différents ne constitue pas un avant/après.",
+        "tn": "المكان بالضبط والصنف وقرارات القصّ ونتائجها موش ثابتين. تصاور من بلايص مختلفة موش مقارنة قبل/بعد."
+      },
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Apres_la_taille_des_oliviers.jpg/960px-Apres_la_taille_des_oliviers.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": {
+        "fr": "Aucune retouche ; version de consultation Wikimedia pour les deux premières images.",
+        "tn": "من غير تعديل؛ نسخة عرض ويكيميديا لأول زوز تصاور."
+      }
+    },
+    {
+      "id": "residus",
+      "file": "taille-residus.jpg",
+      "author": "Ian Alexander",
+      "date": "2019-06-21",
+      "url": "https://commons.wikimedia.org/wiki/File:Olive_Grove_prunings_in_neat_rows._Ostuni,_Puglia.jpg",
+      "title": {
+        "fr": "Les résidus entre les rangs — Ostuni",
+        "tn": "بقايا التقليم بين الصفوف — أوستوني"
+      },
+      "observation": {
+        "fr": "Des résidus sont regroupés en lignes entre les arbres. On peut décrire leur organisation spatiale.",
+        "tn": "بقايا مجمّعة في خطوط بين الأشجار. ننجّمو نوصفو توزيعها في المكان."
+      },
+      "limit": {
+        "fr": "On ne peut pas conclure à leur état sanitaire, à leur masse ou à la meilleure destination à partir de cette image.",
+        "tn": "ما ننجّموش نستنتجو حالتهم الصحية ولا وزنهم ولا أحسن استعمال من الصورة وحدها."
+      },
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Olive_Grove_prunings_in_neat_rows._Ostuni%2C_Puglia.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": {
+        "fr": "Aucune retouche ; version de consultation Wikimedia pour les deux premières images.",
+        "tn": "من غير تعديل؛ نسخة عرض ويكيميديا لأول زوز تصاور."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "A03",
+      "title": "Olivier — Dossier A03, édition du 6 décembre 2026",
+      "url": "https://github.com/pivox/olivier/blob/53209cb1bdfe803557dfc05f8e638953a185e969/approfondissements/fr/A03-taille-architecture-renovation.md",
+      "scope": {
+        "fr": "Dossier pédagogique de départ : décisions, rénovation et grille pratique. Ce n’est pas une validation professionnelle externe.",
+        "tn": "ملف التكوين الأصلي: القرارات، التجديد وتقييم التطبيق. موش مصادقة مهنية خارجية."
+      }
+    },
+    {
+      "id": "COI",
+      "title": "COI — Production techniques in olive growing (2007), chapitre 2, p. 45–64",
+      "url": "https://www.internationaloliveoil.org/wp-content/uploads/2019/12/Olivicultura_eng.pdf#page=46",
+      "scope": {
+        "fr": "Physiologie et conduite de l’olivier. Manuel de 2007 : contextualiser les prescriptions et ne pas recopier un calendrier étranger.",
+        "tn": "فيزيولوجيا الزيتونة والتقليم. كتاب من 2007: نفهمو السياق وما ننقلوش رزنامة أجنبية كما هي."
+      }
+    },
+    {
+      "id": "UC",
+      "title": "UC Marin Master Gardeners — Pruning Cuts",
+      "url": "https://www.ucanr.edu/site/uc-marin-master-gardeners/pruning-cuts",
+      "scope": {
+        "fr": "Types de coupe et démonstrations en arboriculture générale. Ne définit pas une conduite pour Chemlali à Mahdia.",
+        "tn": "أنواع القصّ وعروض في تقليم الأشجار عامّة. ما يحدّدش طريقة خاصة للشملالي في المهدية."
+      }
+    },
+    {
+      "id": "IPM",
+      "title": "University of California IPM — Pruning",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pruning/",
+      "scope": {
+        "fr": "Réponse aux coupes et risques d’une taille excessive ; principes généraux, sans transposition des traitements.",
+        "tn": "ردّ فعل الشجرة ومخاطر التقليم الزايد؛ مبادئ عامة، من غير نقل معاملات دوائية."
+      }
+    },
+    {
+      "id": "UMN",
+      "title": "University of Minnesota Extension — Pruning trees and shrubs",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/pruning-trees-and-shrubs",
+      "scope": {
+        "fr": "Protection des tissus à l’insertion. Le calendrier du Minnesota ne s’applique pas à la Tunisie.",
+        "tn": "المحافظة على أنسجة اتصال الغصن. رزنامة مينيسوتا ما تنطبقش على تونس."
+      }
+    },
+    {
+      "id": "TN",
+      "title": "Ben Rouina, Omri & Trigui (2002) — Acta Horticulturae 586, 321–323",
+      "url": "https://doi.org/10.17660/ActaHortic.2002.586.62",
+      "scope": {
+        "fr": "Notice et résumé consultés, essai sur vieux vergers de Chaâl, Sfax. Le texte intégral et toutes les modalités n’ont pas été vérifiés.",
+        "tn": "تمّت مراجعة الملخّص والبيانات الببليوغرافية، تجربة على زيتون قديم في الشعّال، صفاقس. النص الكامل وتفاصيل التجربة الكل ما تراجعوش."
+      }
+    },
+    {
+      "id": "IOBC",
+      "title": "IOBC-WPRS — Integrated Production Guidelines, Olives (2018)",
+      "url": "https://iobc-wprs.org/ip-tools/general-and-crop-specific-ip-guidelines/olives/",
+      "scope": {
+        "fr": "Principes de production intégrée : aération, équilibre, risques sanitaires. Ne remplace pas un protocole local.",
+        "tn": "مبادئ الإنتاج المندمج: التهوية، التوازن والمخاطر الصحية. ما يعوّضش بروتوكول محلّي."
+      }
+    }
+  ],
+  "videos": [
+    {
+      "title": {
+        "fr": "Suppression d’un axe — UC Marin",
+        "tn": "تنحية غصن — UC Marin"
+      },
+      "url": "https://www.youtube.com/watch?v=rf0-trrIa1c"
+    },
+    {
+      "title": {
+        "fr": "Réduction vers un relais — UC Marin",
+        "tn": "تخفيض نحو بديل — UC Marin"
+      },
+      "url": "https://www.youtube.com/watch?v=vHDoxyv9jns"
+    }
+  ]
+}

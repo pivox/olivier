@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="t d">
+<title id="t">A03 — Arbre fictif annoté avant intervention</title><desc id="d">Arbre fictif. Lire les faits de chaque situation avant de choisir une intervention.</desc>
+<rect width="1000" height="760" fill="#fafaf7"/>
+<g font-family="Arial, sans-serif" fill="#243b31">
+<text x="35" y="40" font-size="24" font-weight="bold">Atelier · Observer / ورشة الملاحظة</text>
+<text x="35" y="71" font-size="16">Schéma fictif · رسم افتراضي</text>
+<ellipse cx="435" cy="330" rx="330" ry="210" fill="#e9eedf"/>
+<path d="M430 640V370 M430 435L310 360L190 300L90 300 M430 400L550 300L680 160 M550 300L700 300 M430 520L600 520" fill="none" stroke="#6c5134" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 360L620 270" stroke="#b4a58c" stroke-width="14" fill="none"/>
+<path d="M430 370L400 210" stroke="#427b4c" stroke-width="10"/>
+<path d="M430 400L470 205" stroke="#9f9e89" stroke-width="8"/>
+<path d="M190 300L155 230" stroke="#8a8982" stroke-width="9"/>
+
+<g fill="#d5dfbf"><ellipse cx="170" cy="313" rx="60" ry="20"/><ellipse cx="120" cy="280" rx="55" ry="18"/><ellipse cx="680" cy="313" rx="55" ry="18"/></g>
+
+
+
+
+</g><g font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#243b31"><text x="120" y="327">A</text><text x="730" y="152">B</text><text x="650" y="274">C</text><text x="360" y="190">D1</text><text x="500" y="190">D2</text><text x="130" y="221">E</text><text x="650" y="532">F</text></g></svg>

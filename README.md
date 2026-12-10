@@ -22,6 +22,16 @@ Un parcours pour comprendre l’olivier, concevoir et conduire une exploitation,
 | Démontrer les acquis |[Portfolio et critères](outils/PORTFOLIO_EXPERT.md)|[ملف أدلة الإتقان](outils/PORTFOLIO_EXPERT.md)|
 | Connaître les limites actuelles |[État de couverture](programme/ETAT_COUVERTURE.md)|[شنوّة موجود وشنوّة مازال](programme/ETAT_COUVERTURE.md)|
 
+## Atelier taille interactif — 10 décembre 2026 / ورشة التقليم
+
+Un complément guidé au cours 10 et au dossier A03 : six étapes bilingues, douze situations corrigées dont quatre de transfert, trois photographies documentaires créditées et un carnet de terrain. Le suivi distingue lecture, résultats sur dossier et pratique déclarée ; les justifications libres ne sont pas notées automatiquement.
+
+تكملة للدرس 10 وملف A03: ستّة مراحل باللغتين، اثناش حالة بالإصلاح منها أربعة لنقل المعارف، ثلاثة تصاور موثّقة وكراس ميدان. المتابعة تفرّق القراية ونتائج التمارين والتطبيق المصرّح بيه؛ التبريرات الحرّة ما تتقيّمش آليّا.
+
+- [Ouvrir l’atelier / افتح الورشة](https://olivier-savoirs.stripedmoat32.chatgpt.site/#/atelier-taille)
+- [Texte et exercices français](ateliers/fr/taille.md) · [النصّ والتمارين بالتونسي](ateliers/tn/taille.md)
+- [Contenu structuré, corrigés, sources et crédits photographiques](ateliers/taille.json).
+
 ## Méthode de travail / طريقة الخدمة
 
 Lire, expliquer avec ses mots, refaire les calculs, résoudre un cas nouveau, appliquer lorsque le contexte le permet, mesurer le résultat et défendre sa conclusion. Les [niveaux personnels 0 à 4](programme/OBJECTIF_EXPERT_FR.md) distinguent compréhension, application et transfert. Le [suivi expert](outils/SUIVI_EXPERT.csv) conserve les preuves et évaluations.
