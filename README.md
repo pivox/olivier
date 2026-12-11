@@ -56,3 +56,11 @@ Le dépôt ne délivre pas de diplôme ni de qualification professionnelle. Les 
 Les fichiers existants conservent leurs chemins. Le [programme des fondations](programme/PROGRAMME_FR.md) et sa [version tounsi](programme/PROGRAMME_TN.md) restent utilisables. Le référentiel étendu se trouve dans [expertise.json](programme/expertise.json). La carte et le suivi peuvent être régénérés avec `python scripts/generer_carte.py` ; les champs personnels du suivi sont préservés.
 
 الدروس القديمة حافظت على روابطها. المرجع الموسّع في JSON والخريطة تتولد منو. برنامج التوليد يحافظ على الخانات الشخصية في المتابعة. أي إضافة علمية تتراجع في اللغتين، بمصادرها وفرضياتها وحدودها.
+
+## Atelier irrigation / ورشة السقي
+
+Six étapes FR/tounsi, douze cas corrigés et les données du laboratoire A05 : bilan de 14 jours, débit, uniformité et conversion en durée. Les chiffres sont fictifs ; la pratique reste à évaluer sur le terrain.
+
+- [Atelier en français](ateliers/fr/irrigation.md)
+- [الورشة بالتونسي](ateliers/tn/irrigation.md)
+- [Données bilingues structurées](ateliers/irrigation.json)
